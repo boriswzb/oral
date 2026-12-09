@@ -1,0 +1,46 @@
+# --- secrets ---------------------------------------------------------------
+.env
+
+# --- python / build --------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.uvcache/
+.pytest_cache/
+
+# --- local binaries and model weights (download, do not commit) -------------
+tools/
+models/
+
+# --- runtime caches --------------------------------------------------------
+data/exports/
+data/tts/
+data/chrome-mirror/
+data/recordings/
+data/users/*/recordings/
+data/*.log
+data/console.out.log
+data/console.err.log
+data/piper_test.mp3
+*.wav
+
+# --- OS / editor -----------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# --- optional third-party tools kept out of the package ---------------------
+vendor/
+/*.pdf
+
+# --- per-machine secrets and dev artifacts ---------------------------------
+data/secret.key
+data/*.png
+data/words.json
+data/pron_result.json
+data/yt_candidates*.json

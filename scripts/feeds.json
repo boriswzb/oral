@@ -1,0 +1,47 @@
+{
+  "_note": "brand feeds for the weekly collector. start/length are seconds; 0 length = keep whole episode.",
+  "feeds": [
+    {
+      "brand": "BBC",
+      "name": "BBC Global News Podcast",
+      "feed": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
+      "start": 40,
+      "length": 300
+    },
+    {
+      "brand": "CBC",
+      "name": "CBC The World This Hour",
+      "feed": "https://www.cbc.ca/podcasting/includes/hourlynews.xml",
+      "start": 15,
+      "length": 300
+    },
+    {
+      "brand": "NBC",
+      "name": "NBC Nightly News",
+      "feed": "https://podcastfeeds.nbcnews.com/l7jK75d0",
+      "start": 60,
+      "length": 300
+    },
+    {
+      "brand": "CNBC",
+      "name": "Squawk on the Street",
+      "feed": "https://feeds.simplecast.com/GcylmXl7",
+      "start": 60,
+      "length": 300
+    },
+    {
+      "brand": "DW",
+      "name": "DW News Brief",
+      "feed": "https://rss.dw.com/syndication/feeds/podcast_en_newsbrief.33191-mrss.xml",
+      "start": 0,
+      "length": 0
+    },
+    {
+      "brand": "CBS",
+      "name": "CBS News Roundup",
+      "feed": "https://rss.amperwave.net/v2/feed/audacynetwork/977da5502b24c5f761a1ddb15b902cbf",
+      "start": 20,
+      "length": 300
+    }
+  ]
+}

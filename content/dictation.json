@@ -1,0 +1,290 @@
+[
+  {
+    "id": "dic-001",
+    "level": "A2",
+    "accent": "en-US",
+    "rate": "-10%",
+    "text": "Hi, this is Daniel from the Berlin office. I'm calling about tomorrow's meeting. Could you send me the agenda before five o'clock? Thanks.",
+    "tricky_words": ["Daniel", "Berlin", "agenda", "five o'clock"],
+    "note": "The name Daniel and the contraction I'm are easy to miss at a natural pace."
+  },
+  {
+    "id": "dic-002",
+    "level": "A2",
+    "accent": "en-GB",
+    "rate": "-10%",
+    "text": "Good morning, everyone. The train was late again, so I missed the start of the stand-up. Has anyone seen the new schedule?",
+    "tricky_words": ["stand-up", "schedule", "anyone", "late again"],
+    "note": "British schedule begins with a /ʃ/ sound, and was late again links smoothly."
+  },
+  {
+    "id": "dic-003",
+    "level": "A2",
+    "accent": "en-US",
+    "rate": "-10%",
+    "text": "Please take the lift to the third floor. Turn left at the kitchen, and you'll see the meeting room at the end of the hall.",
+    "tricky_words": ["lift", "third", "kitchen", "end of the hall"],
+    "note": "The ordinal third and the linked end of the are easy to blur."
+  },
+  {
+    "id": "dic-004",
+    "level": "A2",
+    "accent": "en-IN",
+    "rate": "+0%",
+    "text": "The client will call at half past two. Please keep the file open and write down the order number.",
+    "tricky_words": ["half past two", "file", "order number"],
+    "note": "The time phrase half past two and the compound order number are easy to mishear."
+  },
+  {
+    "id": "dic-005",
+    "level": "A2",
+    "accent": "en-US",
+    "rate": "-10%",
+    "text": "Heavy rain is expected this evening. Drivers should leave work early and avoid the road near the river.",
+    "tricky_words": ["expected", "drivers", "avoid", "river"],
+    "note": "The /v/ in drivers and avoid can soften towards /w/ in fast speech."
+  },
+  {
+    "id": "dic-006",
+    "level": "A2",
+    "accent": "en-GB",
+    "rate": "-10%",
+    "text": "Hello, I'd like to book a table for four at seven thirty. My name is Peter Hale, and the number is on your website.",
+    "tricky_words": ["I'd", "seven thirty", "Peter Hale", "website"],
+    "note": "The contraction I'd and the surname Hale are easily lost after a greeting."
+  },
+  {
+    "id": "dic-007",
+    "level": "A2",
+    "accent": "en-AU",
+    "rate": "+0%",
+    "text": "We're meeting at the cafe near the park. Bring your laptop and the new contract, and don't be late.",
+    "tricky_words": ["We're", "cafe", "contract", "don't"],
+    "note": "The contraction We're passes quickly, and the Australian cafe vowel is very open."
+  },
+  {
+    "id": "dic-008",
+    "level": "A2",
+    "accent": "en-US",
+    "rate": "-10%",
+    "text": "The printer on the second floor is broken. Please use the one in reception until Monday morning.",
+    "tricky_words": ["printer", "second", "reception", "Monday"],
+    "note": "The ordinal second and reception sound similar when the speaker hurries."
+  },
+  {
+    "id": "dic-009",
+    "level": "B1",
+    "accent": "en-US",
+    "rate": "-10%",
+    "text": "So, just to recap, we've got three items on the agenda. The first is the budget, then the hiring plan, and finally the launch date. Any questions before we start?",
+    "tricky_words": ["recap", "we've", "agenda", "hiring plan"],
+    "note": "The contraction we've and the phrase Any questions reduce heavily in meeting speech."
+  },
+  {
+    "id": "dic-010",
+    "level": "B1",
+    "accent": "en-GB",
+    "rate": "+0%",
+    "text": "Hi, it's Sarah. I'm afraid I can't make the two o'clock call because the client has moved it to four. Could you let the others know?",
+    "tricky_words": ["I'm afraid", "can't", "two o'clock", "four"],
+    "note": "Can't and can are easy to confuse, and the two numbers are the key information."
+  },
+  {
+    "id": "dic-011",
+    "level": "B1",
+    "accent": "en-US",
+    "rate": "+0%",
+    "text": "How was your weekend? I went hiking with my brother, but the weather turned, so we came back earlier than planned.",
+    "tricky_words": ["hiking", "brother", "turned", "earlier"],
+    "note": "The past-tense endings in turned and planned are weak at conversational speed."
+  },
+  {
+    "id": "dic-012",
+    "level": "B1",
+    "accent": "en-IN",
+    "rate": "+15%",
+    "text": "Actually, the report is almost ready. I just need to check the figures with Finance, and then I'll send it across this afternoon.",
+    "tricky_words": ["Actually", "figures", "Finance", "across"],
+    "note": "The word Actually is often swallowed, and send it across links into one sound."
+  },
+  {
+    "id": "dic-013",
+    "level": "B1",
+    "accent": "en-GB",
+    "rate": "-10%",
+    "text": "The company said it would open a new office in Cairo next year. The move is part of a plan to expand its engineering team.",
+    "tricky_words": ["said it", "Cairo", "part of", "expand"],
+    "note": "Said it links to sound like one word, and Cairo is a proper name with an unusual vowel."
+  },
+  {
+    "id": "dic-014",
+    "level": "B1",
+    "accent": "en-US",
+    "rate": "+0%",
+    "text": "When you get to the client's office, ask for Nadia at reception. She'll give you a visitor pass and show you where to wait.",
+    "tricky_words": ["client's", "Nadia", "visitor pass", "where to"],
+    "note": "The possessive client's and the name Nadia are easy to lose in connected speech."
+  },
+  {
+    "id": "dic-015",
+    "level": "B1",
+    "accent": "en-AU",
+    "rate": "+0%",
+    "text": "We've had a few issues with the supplier, but they've promised to fix the delivery by Wednesday. I'll keep you posted.",
+    "tricky_words": ["We've", "they've", "supplier", "Wednesday"],
+    "note": "Two contractions and the day name Wednesday make this harder than it looks."
+  },
+  {
+    "id": "dic-016",
+    "level": "B1",
+    "accent": "en-IN",
+    "rate": "+15%",
+    "text": "Could you clarify what you mean by end of next week? Is that Friday, or does it include the weekend? I want to give the team a clear deadline.",
+    "tricky_words": ["clarify", "mean by", "include", "deadline"],
+    "note": "The phrase end of next week is ambiguous, and the speaker expects a precise answer."
+  },
+  {
+    "id": "dic-017",
+    "level": "B2",
+    "accent": "en-US",
+    "rate": "+0%",
+    "text": "I think we're underestimating the integration work. The API looks straightforward, but the authentication flow has already caused two delays. We should add a buffer before we commit.",
+    "tricky_words": ["underestimating", "integration", "authentication", "buffer"],
+    "note": "Four-syllable technical words and the weak has already make the middle clause dense."
+  },
+  {
+    "id": "dic-018",
+    "level": "B2",
+    "accent": "en-GB",
+    "rate": "+15%",
+    "text": "Hi, it's David. I've spoken to the vendor, and they're saying the licence renewal will cost about fifteen percent more. Can we discuss it before Thursday?",
+    "tricky_words": ["vendor", "licence", "fifteen", "Thursday"],
+    "note": "Fifteen versus fifty is the key number trap, and British licence ends in /s/."
+  },
+  {
+    "id": "dic-019",
+    "level": "B2",
+    "accent": "en-US",
+    "rate": "+15%",
+    "text": "The startup announced it had raised fifty million dollars to build data centers in North Africa. The funding will support about two hundred engineering jobs.",
+    "tricky_words": ["startup", "fifty million", "data centers", "two hundred"],
+    "note": "Large numbers and the difference between fifty and fifteen must be caught exactly."
+  },
+  {
+    "id": "dic-020",
+    "level": "B2",
+    "accent": "en-IN",
+    "rate": "+15%",
+    "text": "Please note that the shipment has left Mumbai and should arrive in Cairo by the twenty-third. We'll confirm once customs clears it.",
+    "tricky_words": ["shipment", "Mumbai", "twenty-third", "customs"],
+    "note": "The ordinal date twenty-third and the name Mumbai are easily misheard."
+  },
+  {
+    "id": "dic-021",
+    "level": "B2",
+    "accent": "en-AU",
+    "rate": "+15%",
+    "text": "We're flat out this week, so I've pushed the review to Monday. If you need it sooner, send me a message and I'll see what I can do.",
+    "tricky_words": ["flat out", "pushed", "sooner", "message"],
+    "note": "The Australian idiom flat out is not literal, and the contraction I've is weak."
+  },
+  {
+    "id": "dic-022",
+    "level": "B2",
+    "accent": "en-US",
+    "rate": "+25%",
+    "text": "Look, the current design won't scale past about ten thousand users. We can patch it now, but we'll pay for it in six months. I'd rather fix the bottleneck properly.",
+    "tricky_words": ["won't", "ten thousand", "patch", "bottleneck"],
+    "note": "Fast speech plus the contraction won't and the idiom pay for it make this dense."
+  },
+  {
+    "id": "dic-023",
+    "level": "B2",
+    "accent": "en-GB",
+    "rate": "+25%",
+    "text": "I'm ringing about the invoice you sent on the fourteenth. The amount doesn't match the quote, and we've been charged for two extra days. Could you look into it?",
+    "tricky_words": ["ringing", "invoice", "fourteenth", "quote", "charged"],
+    "note": "British ringing, the date fourteenth, and the reduced doesn't are all easy to miss."
+  },
+  {
+    "id": "dic-024",
+    "level": "B2",
+    "accent": "en-GB",
+    "rate": "+15%",
+    "text": "The regulator has warned that several firms are still failing to report data breaches within seventy-two hours. Companies now face larger fines for delays.",
+    "tricky_words": ["regulator", "breaches", "seventy-two", "fines"],
+    "note": "The /z/ in firms and the compound number seventy-two are easy to lose."
+  },
+  {
+    "id": "dic-025",
+    "level": "C1",
+    "accent": "en-US",
+    "rate": "+15%",
+    "text": "Before we sign off, I want to flag a dependency nobody's mentioned. The migration depends on the identity team, and they're already two sprints behind. If we ignore that, the timeline is fiction.",
+    "tricky_words": ["sign off", "dependency", "identity", "sprints", "fiction"],
+    "note": "Fast meeting speech, the idiom sign off, and the contraction nobody's all compress."
+  },
+  {
+    "id": "dic-026",
+    "level": "C1",
+    "accent": "en-GB",
+    "rate": "+25%",
+    "text": "Hi, it's Priya. I've just come out of the steering committee, and the budget's been cut by roughly a third. We need to rethink scope rather than pretend we can deliver everything.",
+    "tricky_words": ["steering committee", "budget's", "roughly a third", "scope"],
+    "note": "The contractions it's and budget's plus roughly a third make the message easy to misread."
+  },
+  {
+    "id": "dic-027",
+    "level": "C1",
+    "accent": "en-IN",
+    "rate": "+25%",
+    "text": "The client is asking for a firm commitment by Friday, but our test environment has been unstable for a fortnight. I'd suggest we give them a conditional date with a clear caveat.",
+    "tricky_words": ["fortnight", "conditional", "caveat", "firm commitment"],
+    "note": "Indian English rhythm plus the words fortnight and caveat raise the difficulty."
+  },
+  {
+    "id": "dic-028",
+    "level": "C1",
+    "accent": "en-AU",
+    "rate": "+25%",
+    "text": "The report found that nearly half of the surveyed engineers had considered leaving their jobs in the past year, citing workload and limited career progression.",
+    "tricky_words": ["surveyed", "considered", "citing", "progression"],
+    "note": "The /d/ in surveyed and three abstract nouns in a row make the sentence hard to hold."
+  },
+  {
+    "id": "dic-029",
+    "level": "C1",
+    "accent": "en-US",
+    "rate": "+25%",
+    "text": "I appreciate you chasing this, but the fix you've proposed doesn't address the root cause. It'll hold for a day or two, then we'll be back where we started.",
+    "tricky_words": ["appreciate", "chasing", "doesn't", "root cause"],
+    "note": "The polite opener is fast, and doesn't address reduces to a single blur of sound."
+  },
+  {
+    "id": "dic-030",
+    "level": "C1",
+    "accent": "en-GB",
+    "rate": "+15%",
+    "text": "Once you've collected the badge, take the service lift to the fourth floor. Ask for Doctor Whitfield's assistant, and mention that you're here for the audit.",
+    "tricky_words": ["badge", "service lift", "Whitfield's", "audit"],
+    "note": "The surname Whitfield and the linked that you're here are easy to mishear."
+  },
+  {
+    "id": "dic-031",
+    "level": "C1",
+    "accent": "en-IN",
+    "rate": "+15%",
+    "text": "The government has announced a new visa route for skilled workers, but applicants will need to show proof of employment and a minimum salary threshold.",
+    "tricky_words": ["visa route", "applicants", "proof of employment", "threshold"],
+    "note": "The cluster in threshold and the phrase proof of employment are the main traps."
+  },
+  {
+    "id": "dic-032",
+    "level": "C1",
+    "accent": "en-GB",
+    "rate": "+25%",
+    "text": "To be blunt, the proposal solves a problem we don't have. The real constraint is latency, and none of these changes touch it. Can we go back to the actual requirement?",
+    "tricky_words": ["blunt", "constraint", "latency", "none of these"],
+    "note": "Fast, confrontational speech with the idiom to be blunt and the cluster in constraint."
+  }
+]

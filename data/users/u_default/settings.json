@@ -1,0 +1,12 @@
+{
+  "llm": {
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-chat"
+  },
+  "asr": {
+    "model": "small.en",
+    "device": "cpu",
+    "compute": "int8",
+    "threads": 6
+  }
+}

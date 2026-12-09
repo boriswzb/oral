@@ -1,0 +1,842 @@
+[
+  {
+    "id": "mono-001",
+    "category": "self_intro",
+    "level": "B1",
+    "prompt": "Could you tell me a little about your career so far and how you got into engineering?",
+    "prep_seconds": 15,
+    "speak_seconds": 75,
+    "key_points": [
+      "Where you started and what drew you to engineering",
+      "One or two key moves and why you made them",
+      "What you do now and the thread that connects it all",
+      "What you want to do next"
+    ],
+    "useful_phrases": [
+      "I started out as a junior engineer at...",
+      "What drew me in was the chance to...",
+      "Since then I've moved into...",
+      "Looking back, the turning point was..."
+    ],
+    "common_pitfall": "Chinese learners often read out a chronological list of job titles without explaining the decisions, so it sounds like a CV rather than a story."
+  },
+  {
+    "id": "mono-002",
+    "category": "self_intro",
+    "level": "B2",
+    "prompt": "What would you say are your main strengths, and which weakness are you actively working on?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "One strength with a concrete example of impact",
+      "A genuine weakness that is not fatal to the role",
+      "What you have done about it recently",
+      "Evidence of progress, not just intention"
+    ],
+    "useful_phrases": [
+      "I'd say my strong suit is...",
+      "I've had to work on...",
+      "What has helped is...",
+      "I'm still a work in progress on that."
+    ],
+    "common_pitfall": "A safe but empty answer like 'I work too hard' sounds evasive; Chinese candidates often avoid naming a real weakness because they fear it will be held against them."
+  },
+  {
+    "id": "mono-003",
+    "category": "self_intro",
+    "level": "B2",
+    "prompt": "Why do you want this role, and what do you think you would bring to the team?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "A reason specific to this company or product",
+      "The skills and experience that match the role",
+      "What you would contribute in the first few months",
+      "A realistic longer-term ambition"
+    ],
+    "useful_phrases": [
+      "What attracts me is...",
+      "I'd bring...",
+      "In the first few months I'd...",
+      "Longer term, I'd like to..."
+    ],
+    "common_pitfall": "Generic flattery such as 'your company is very famous' without linking it to the actual work shows no research and no fit."
+  },
+  {
+    "id": "mono-004",
+    "category": "self_intro",
+    "level": "B1",
+    "prompt": "You've moved from China to Egypt. How has that relocation been for you?",
+    "prep_seconds": 15,
+    "speak_seconds": 75,
+    "key_points": [
+      "Your first impression of Cairo",
+      "One practical challenge and how you handled it",
+      "What you have got used to",
+      "What the move has taught you"
+    ],
+    "useful_phrases": [
+      "At first I found it...",
+      "It took me a while to...",
+      "What surprised me most was...",
+      "I've gradually got used to..."
+    ],
+    "common_pitfall": "Answering only 'it is very interesting' gives the examiner nothing to follow up, and the lack of concrete detail makes the answer sound memorised."
+  },
+  {
+    "id": "mono-005",
+    "category": "self_intro",
+    "level": "C1",
+    "prompt": "Where do you see yourself in five years, and what would you need from an employer to get there?",
+    "prep_seconds": 30,
+    "speak_seconds": 120,
+    "key_points": [
+      "A direction rather than a single job title",
+      "The capabilities you want to build",
+      "The kind of support an employer can realistically give",
+      "A note of flexibility about how you get there"
+    ],
+    "useful_phrases": [
+      "In five years I'd hope to have...",
+      "I'm realistic that...",
+      "What would help is...",
+      "I'd rather grow depth than..."
+    ],
+    "common_pitfall": "Either 'I want to be a manager' with no path, or 'I don't know', both of which sound unprepared; the answer needs a direction and a rationale."
+  },
+  {
+    "id": "mono-006",
+    "category": "self_intro",
+    "level": "B1",
+    "prompt": "What should I know about you that isn't on your CV?",
+    "prep_seconds": 15,
+    "speak_seconds": 60,
+    "key_points": [
+      "One detail about how you work",
+      "Something you care about that explains your motivation",
+      "A short example or habit",
+      "A link back to the role"
+    ],
+    "useful_phrases": [
+      "Beyond the CV...",
+      "People tell me I'm...",
+      "What I care about is...",
+      "One thing I'd add is..."
+    ],
+    "common_pitfall": "Repeating the CV line by line, or oversharing personal information that has nothing to do with work."
+  },
+  {
+    "id": "mono-007",
+    "category": "work_project",
+    "level": "B1",
+    "prompt": "Imagine it's Monday standup. Give us a quick update on what you did last week and what you're doing this week.",
+    "prep_seconds": 15,
+    "speak_seconds": 60,
+    "key_points": [
+      "What you finished, with a concrete result",
+      "What is in progress now",
+      "Any blocker and what you need",
+      "What you expect by Friday"
+    ],
+    "useful_phrases": [
+      "Since last Friday I've...",
+      "I'm currently...",
+      "I'm blocked on...",
+      "I could use a hand with..."
+    ],
+    "common_pitfall": "Vague summaries like 'I did some work on the project' leave out status, blockers and dates, which is exactly what standup is for."
+  },
+  {
+    "id": "mono-008",
+    "category": "work_project",
+    "level": "B2",
+    "prompt": "Your project will miss its original deadline. How would you explain the delay to your manager?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "Flag the problem early rather than at the deadline",
+      "The real cause, stated without blaming individuals",
+      "The impact on scope, customers or other teams",
+      "A revised plan and date, plus how you will prevent a repeat"
+    ],
+    "useful_phrases": [
+      "I want to flag something before it becomes a surprise.",
+      "The root cause was...",
+      "The knock-on effect is...",
+      "To get back on track, I propose..."
+    ],
+    "common_pitfall": "Using the passive voice to avoid ownership, as in 'the delay happened', and blaming another team makes the manager trust the message less."
+  },
+  {
+    "id": "mono-009",
+    "category": "work_project",
+    "level": "C1",
+    "prompt": "You think your manager's technical decision is wrong. How would you raise that disagreement?",
+    "prep_seconds": 30,
+    "speak_seconds": 120,
+    "key_points": [
+      "Choose a private setting and the right moment",
+      "Focus on evidence, risk and trade-offs rather than personality",
+      "Acknowledge what the manager is optimising for",
+      "Offer an alternative and commit once the decision is made"
+    ],
+    "useful_phrases": [
+      "Can I push back on one point?",
+      "My concern is what happens when...",
+      "Have we considered...",
+      "If we go that way, I'd suggest..."
+    ],
+    "common_pitfall": "Either staying silent in the meeting and complaining afterwards, or saying 'you are wrong' in front of the team, which turns a technical disagreement into a loss of face."
+  },
+  {
+    "id": "mono-010",
+    "category": "work_project",
+    "level": "C1",
+    "prompt": "Walk me through an architecture decision you made. What alternatives did you weigh, and how did you decide?",
+    "prep_seconds": 30,
+    "speak_seconds": 120,
+    "key_points": [
+      "The context and the constraint that mattered most",
+      "At least two realistic options",
+      "The criteria you used and the trade-off you accepted",
+      "The outcome and what you would do differently"
+    ],
+    "useful_phrases": [
+      "The constraint that drove the design was...",
+      "We weighed... against...",
+      "The deciding factor was...",
+      "In hindsight, I'd..."
+    ],
+    "common_pitfall": "Describing only the technology chosen, with no alternatives or trade-offs, which makes the decision sound accidental rather than reasoned."
+  },
+  {
+    "id": "mono-011",
+    "category": "work_project",
+    "level": "B2",
+    "prompt": "A client calls to complain that the last release broke their workflow. What do you say?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "Acknowledge the impact before explaining anything",
+      "Clarify the facts and scope of the problem",
+      "An immediate workaround or containment step",
+      "A timeline for the fix and a named point of contact"
+    ],
+    "useful_phrases": [
+      "I'm sorry you're dealing with that.",
+      "Let me make sure I understand what changed for you.",
+      "The first thing I can do is...",
+      "I'll update you by..."
+    ],
+    "common_pitfall": "Defending the team or explaining the technical cause before acknowledging the customer's disruption, which sounds like an excuse."
+  },
+  {
+    "id": "mono-012",
+    "category": "work_project",
+    "level": "C1",
+    "prompt": "Another team needs your engineers for a week, but your own deadline is at risk. How do you negotiate?",
+    "prep_seconds": 30,
+    "speak_seconds": 120,
+    "key_points": [
+      "Understand the request and the real deadline behind it",
+      "State your constraints and what is genuinely fixed",
+      "Offer options rather than a flat no",
+      "Agree the trade-off in writing and escalate only if needed"
+    ],
+    "useful_phrases": [
+      "Let's separate what's fixed from what's flexible.",
+      "We can offer... if...",
+      "What would make this work on your side?",
+      "Let's put that in writing so we're aligned."
+    ],
+    "common_pitfall": "Saying yes immediately to avoid conflict, then missing your own deadline; the polite thing is a clear trade-off, not an uncontrolled commitment."
+  },
+  {
+    "id": "mono-013",
+    "category": "work_project",
+    "level": "B1",
+    "prompt": "Describe a typical working day in your current role, including the tools you use.",
+    "prep_seconds": 15,
+    "speak_seconds": 75,
+    "key_points": [
+      "How the day usually starts",
+      "The main type of work you do",
+      "The tools and people you rely on",
+      "The part you enjoy most"
+    ],
+    "useful_phrases": [
+      "A typical day starts with...",
+      "Most of my time goes on...",
+      "I rely on...",
+      "The part I enjoy most is..."
+    ],
+    "common_pitfall": "Dropping 'am', as in 'I very busy', and listing tool names without saying what you use them for."
+  },
+  {
+    "id": "mono-014",
+    "category": "work_project",
+    "level": "B1",
+    "prompt": "You're going on leave for two weeks. How would you hand over your work to a colleague?",
+    "prep_seconds": 15,
+    "speak_seconds": 75,
+    "key_points": [
+      "A short list of what is in progress",
+      "Who owns each item while you are away",
+      "The main risks and deadlines",
+      "A check-in plan before you leave"
+    ],
+    "useful_phrases": [
+      "I'd start by...",
+      "The main thing to watch is...",
+      "I've asked... to cover...",
+      "Before I leave, I'll..."
+    ],
+    "common_pitfall": "Only listing tasks without priorities or risks, so the colleague knows what exists but not what will break first."
+  },
+  {
+    "id": "mono-015",
+    "category": "opinion",
+    "level": "B1",
+    "prompt": "Some companies want everyone back in the office. What's your view on remote work?",
+    "prep_seconds": 15,
+    "speak_seconds": 75,
+    "key_points": [
+      "Your overall position in one sentence",
+      "One benefit and one drawback",
+      "The conditions under which it works",
+      "A short personal example"
+    ],
+    "useful_phrases": [
+      "On balance, I think...",
+      "The upside is...",
+      "The downside is...",
+      "It works best when..."
+    ],
+    "common_pitfall": "Giving a one-sided answer with no concession, and using 'I very like' instead of 'I really like'."
+  },
+  {
+    "id": "mono-016",
+    "category": "opinion",
+    "level": "B2",
+    "prompt": "Do you think AI will replace software engineers? Why or why not?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "Distinguish tasks from whole jobs",
+      "What AI is already good at and where it fails",
+      "How the engineer's role is likely to shift",
+      "One risk that needs human judgement"
+    ],
+    "useful_phrases": [
+      "It's already changing...",
+      "I don't think it replaces...",
+      "The bigger risk is...",
+      "Engineers will need to..."
+    ],
+    "common_pitfall": "Making absolute predictions such as 'AI will never replace us' without examples, which sounds like hope rather than analysis."
+  },
+  {
+    "id": "mono-017",
+    "category": "opinion",
+    "level": "B2",
+    "prompt": "How do you balance a demanding job with your life outside work?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "One or two boundaries you actually keep",
+      "How you plan around peak periods",
+      "What you do to recover",
+      "An honest admission that it is not always perfect"
+    ],
+    "useful_phrases": [
+      "I try to protect...",
+      "During crunch periods...",
+      "I've learned to...",
+      "It's not perfect, but..."
+    ],
+    "common_pitfall": "Claiming perfect balance while describing eighty-hour weeks, which sounds either unrealistic or dishonest."
+  },
+  {
+    "id": "mono-018",
+    "category": "opinion",
+    "level": "C1",
+    "prompt": "What do you think companies owe to the open-source projects they depend on?",
+    "prep_seconds": 30,
+    "speak_seconds": 120,
+    "key_points": [
+      "The asymmetry between use and contribution",
+      "Obligations beyond money: code, security, documentation",
+      "The role of licences and governance",
+      "A sustainable model you would support"
+    ],
+    "useful_phrases": [
+      "There's a real asymmetry between...",
+      "The obligation isn't only financial.",
+      "A sustainable model would...",
+      "The licence matters because..."
+    ],
+    "common_pitfall": "Moralising with 'companies should support open source' but never naming a mechanism, such as funding maintainers, upstreaming fixes or paying for security audits."
+  },
+  {
+    "id": "mono-019",
+    "category": "opinion",
+    "level": "B2",
+    "prompt": "What should get someone promoted: technical skill, impact, or tenure?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "State which criterion you weight most and why",
+      "Explain how you would evidence impact",
+      "Say why tenure alone is a weak signal",
+      "Address the fairness or bias risk"
+    ],
+    "useful_phrases": [
+      "I'd weight... most heavily.",
+      "Promotion should track...",
+      "Tenure alone...",
+      "The evidence I'd look for is..."
+    ],
+    "common_pitfall": "Listing all three as important without ranking them, which avoids the question; the examiner wants a defensible position."
+  },
+  {
+    "id": "mono-020",
+    "category": "opinion",
+    "level": "B1",
+    "prompt": "Is overtime ever acceptable? What's your experience?",
+    "prep_seconds": 15,
+    "speak_seconds": 60,
+    "key_points": [
+      "When overtime is genuinely justified",
+      "When it becomes a symptom of bad planning",
+      "One example from your own experience",
+      "What you would say no to"
+    ],
+    "useful_phrases": [
+      "I think it's fine when...",
+      "The problem starts when...",
+      "In my experience...",
+      "Ideally, we would..."
+    ],
+    "common_pitfall": "A simplistic 'overtime is good' or 'overtime is bad' with no personal example, which sounds like a slogan rather than a view."
+  },
+  {
+    "id": "mono-021",
+    "category": "opinion",
+    "level": "C1",
+    "prompt": "Some teams ship fast and fix later; others test everything. Where do you stand?",
+    "prep_seconds": 30,
+    "speak_seconds": 120,
+    "key_points": [
+      "Reject the false binary and name the real variable",
+      "How reversible the change is and the blast radius",
+      "The guardrails that make speed safe",
+      "A concrete example from your work"
+    ],
+    "useful_phrases": [
+      "It depends less on speed than on...",
+      "For reversible changes...",
+      "The line I'd draw is...",
+      "You can move fast without..."
+    ],
+    "common_pitfall": "Taking one side as an identity, as in 'I'm a move-fast person', without defining when speed is unacceptable."
+  },
+  {
+    "id": "mono-022",
+    "category": "opinion",
+    "level": "B2",
+    "prompt": "Should engineers choose their own tools, or should companies standardise?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "The case for standardisation",
+      "The case for local choice",
+      "Where you would draw the line",
+      "The hidden costs of each approach"
+    ],
+    "useful_phrases": [
+      "Standardising helps when...",
+      "But choice matters when...",
+      "A sensible middle ground is...",
+      "The hidden cost is..."
+    ],
+    "common_pitfall": "Ending with 'both are important' without making a call; B2 answers need a position, even a qualified one."
+  },
+  {
+    "id": "mono-023",
+    "category": "problem_solving",
+    "level": "B1",
+    "prompt": "You realise a task you promised will take three more days. What do you do?",
+    "prep_seconds": 15,
+    "speak_seconds": 60,
+    "key_points": [
+      "Tell the right person as soon as you know",
+      "Give the reason briefly, without excuses",
+      "Offer options, such as reduced scope or extra help",
+      "Make a new commitment and confirm it"
+    ],
+    "useful_phrases": [
+      "I'd tell... as soon as I realised.",
+      "The reason is...",
+      "I can either... or...",
+      "I'll confirm by..."
+    ],
+    "common_pitfall": "Hiding the problem until the deadline and hedging with 'maybe', which turns a small delay into a trust problem."
+  },
+  {
+    "id": "mono-024",
+    "category": "problem_solving",
+    "level": "B2",
+    "prompt": "A bug in production is affecting customers. Talk me through your first thirty minutes.",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "Contain the impact first",
+      "Assess scope and severity with data",
+      "Communicate to stakeholders and support",
+      "Fix or roll back, then plan the post-mortem"
+    ],
+    "useful_phrases": [
+      "First I'd stop the bleeding by...",
+      "The priority is to...",
+      "I'd keep support and customers informed...",
+      "Once it's stable, we'll..."
+    ],
+    "common_pitfall": "Jumping straight into root-cause analysis while customers are still affected; containment comes before explanation."
+  },
+  {
+    "id": "mono-025",
+    "category": "problem_solving",
+    "level": "B2",
+    "prompt": "Two managers give you urgent tasks on the same morning. How do you decide what to do first?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "Clarify impact, deadline and dependencies",
+      "Surface the conflict rather than absorbing it",
+      "Agree a sequence with both managers",
+      "Record the decision and update if it changes"
+    ],
+    "useful_phrases": [
+      "I'd ask what happens if this slips.",
+      "The question is which one is truly...",
+      "I'd put the conflict in front of both of them.",
+      "Then I'd confirm the order in writing."
+    ],
+    "common_pitfall": "Trying to do both silently and delivering neither; Chinese learners often see escalation as complaining rather than as protecting delivery."
+  },
+  {
+    "id": "mono-026",
+    "category": "problem_solving",
+    "level": "C1",
+    "prompt": "A colleague keeps missing agreed handovers, which slows you down. How would you handle it?",
+    "prep_seconds": 30,
+    "speak_seconds": 120,
+    "key_points": [
+      "Start from specific facts, not labels",
+      "Have a private conversation and ask what is behind it",
+      "State the impact and the change you need",
+      "Agree a follow-up and escalate only if the pattern continues"
+    ],
+    "useful_phrases": [
+      "I'd start from a couple of specific examples.",
+      "I don't know what's behind it, so I'd ask.",
+      "What I need is...",
+      "If it continues, I'd..."
+    ],
+    "common_pitfall": "Labelling the colleague 'lazy' and complaining to everyone except the person involved, which poisons the team without solving the handover."
+  },
+  {
+    "id": "mono-027",
+    "category": "problem_solving",
+    "level": "B2",
+    "prompt": "Your visa renewal is delayed and you may miss an important onsite meeting. What's your plan?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "Verify the facts and the earliest possible date",
+      "Inform the meeting owner and stakeholders early",
+      "Propose a remote alternative or a deputy",
+      "Keep everyone updated and avoid promising dates you do not control"
+    ],
+    "useful_phrases": [
+      "The first thing is to confirm...",
+      "I've already contacted...",
+      "As a fallback, I could...",
+      "I'll keep you posted as soon as I hear."
+    ],
+    "common_pitfall": "Panicking publicly or over-promising a visa date; the professional move is a clear fallback plan and regular updates."
+  },
+  {
+    "id": "mono-028",
+    "category": "problem_solving",
+    "level": "B2",
+    "prompt": "A major outage is resolved. How would you explain what happened to non-technical stakeholders?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "Lead with customer impact in plain language",
+      "A short timeline of detection, response and recovery",
+      "The cause at the right level of detail",
+      "What has changed to prevent a repeat"
+    ],
+    "useful_phrases": [
+      "In plain terms...",
+      "The service was unavailable for...",
+      "We've put... in place...",
+      "I want to be clear that..."
+    ],
+    "common_pitfall": "Burying the customer impact under jargon and a long root-cause explanation, which makes stakeholders think the team is hiding something."
+  },
+  {
+    "id": "mono-029",
+    "category": "situational",
+    "level": "B1",
+    "prompt": "Introduce yourself to a new team on your first day. What do you say?",
+    "prep_seconds": 15,
+    "speak_seconds": 60,
+    "key_points": [
+      "Your name and what you will work on",
+      "A little relevant background",
+      "How you like to work",
+      "An invitation for people to come and talk"
+    ],
+    "useful_phrases": [
+      "Hi everyone, I'm...",
+      "I'll be working on...",
+      "I'm still learning how things work here.",
+      "Please tell me if I miss something obvious."
+    ],
+    "common_pitfall": "A long, formal speech that lists every past job; a first-day introduction should be short, warm and invite conversation."
+  },
+  {
+    "id": "mono-030",
+    "category": "situational",
+    "level": "B1",
+    "prompt": "You're at lunch with colleagues you don't know well. How do you start a conversation?",
+    "prep_seconds": 15,
+    "speak_seconds": 60,
+    "key_points": [
+      "An open question about them",
+      "Listening and following up on one detail",
+      "Sharing something small about yourself",
+      "An easy way to include others or end politely"
+    ],
+    "useful_phrases": [
+      "How long have you been working here?",
+      "What's good to eat around here?",
+      "I'm still getting used to...",
+      "Speaking of which..."
+    ],
+    "common_pitfall": "Asking only yes-or-no questions, or interviewing people without sharing anything, which makes the conversation feel like an interrogation."
+  },
+  {
+    "id": "mono-031",
+    "category": "situational",
+    "level": "B2",
+    "prompt": "Call a supplier to chase a late delivery. What do you say?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "Identify yourself and the order",
+      "State the agreed date and the current status",
+      "Explain the impact on your side",
+      "Ask for a firm commitment and a named contact"
+    ],
+    "useful_phrases": [
+      "I'm calling about order...",
+      "The agreed date was...",
+      "We need it by... because...",
+      "Can you confirm that in writing?"
+    ],
+    "common_pitfall": "Being so indirect that there is no clear request; 'maybe you can hurry' does not give the supplier a date or a consequence."
+  },
+  {
+    "id": "mono-032",
+    "category": "situational",
+    "level": "B2",
+    "prompt": "Present a two-minute status update on your project to senior stakeholders.",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "A headline status in the first sentence",
+      "Progress against the milestone",
+      "The main risk and its mitigation",
+      "A specific ask or decision needed"
+    ],
+    "useful_phrases": [
+      "The headline is...",
+      "We're on track for...",
+      "The main risk is...",
+      "What I need from you is..."
+    ],
+    "common_pitfall": "Giving a chronological list of activities with no headline or ask, so senior listeners cannot tell whether they need to act."
+  },
+  {
+    "id": "mono-033",
+    "category": "situational",
+    "level": "B2",
+    "prompt": "You didn't understand an instruction in a meeting. How do you ask for clarification without losing face?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "Take responsibility for the confusion",
+      "Ask a specific question, not a general one",
+      "Paraphrase what you understood",
+      "Confirm the action and deadline"
+    ],
+    "useful_phrases": [
+      "Can I just check one thing?",
+      "When you say..., do you mean...?",
+      "So the priority is..., right?",
+      "Could you give me an example?"
+    ],
+    "common_pitfall": "Nodding and then guessing, or saying 'I don't understand' with no specifics; a precise question actually signals competence."
+  },
+  {
+    "id": "mono-034",
+    "category": "situational",
+    "level": "B1",
+    "prompt": "A colleague's code reviews are slowing you down. How would you give that feedback?",
+    "prep_seconds": 15,
+    "speak_seconds": 60,
+    "key_points": [
+      "Ask permission to give feedback",
+      "One specific example, not a general complaint",
+      "The impact on your work",
+      "A request and an offer to help"
+    ],
+    "useful_phrases": [
+      "Can I share something with you?",
+      "When..., I found...",
+      "It would help if...",
+      "How does that sound?"
+    ],
+    "common_pitfall": "Using 'you always' and giving no example, which makes the colleague defensive and the feedback easy to dismiss."
+  },
+  {
+    "id": "mono-035",
+    "category": "abstract",
+    "level": "B2",
+    "prompt": "How is technology changing the way people work together?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "Two concrete changes in collaboration",
+      "One benefit and one cost",
+      "Who gains and who is left behind",
+      "What teams should do about it"
+    ],
+    "useful_phrases": [
+      "On the one hand...",
+      "What worries me is...",
+      "The people who benefit most are...",
+      "We need to think about..."
+    ],
+    "common_pitfall": "Falling back on robot and AI clichés instead of describing a workplace example, such as distributed teams or always-on messaging."
+  },
+  {
+    "id": "mono-036",
+    "category": "abstract",
+    "level": "C1",
+    "prompt": "When is it right to move fast and accept technical risk?",
+    "prep_seconds": 30,
+    "speak_seconds": 120,
+    "key_points": [
+      "Classify the risk rather than treating it as one thing",
+      "Reversibility and blast radius as decision criteria",
+      "The mitigations that make speed defensible",
+      "Who should make the call"
+    ],
+    "useful_phrases": [
+      "The first question is what happens if this fails.",
+      "If the damage is reversible...",
+      "The blast radius matters more than...",
+      "Speed is only safe when..."
+    ],
+    "common_pitfall": "Repeating 'move fast and break things' as a principle without conditions, which sounds reckless in a safety-critical discussion."
+  },
+  {
+    "id": "mono-037",
+    "category": "abstract",
+    "level": "B2",
+    "prompt": "Tell me about a failure and what you learned from it.",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "A specific failure you owned",
+      "The impact on the team or customer",
+      "The lesson, stated precisely",
+      "The behaviour you changed afterwards"
+    ],
+    "useful_phrases": [
+      "It was my call, and it was wrong.",
+      "What I missed was...",
+      "Since then I've...",
+      "The hard part was admitting..."
+    ],
+    "common_pitfall": "Choosing a humble-brag failure or blaming circumstances, which signals low self-awareness rather than growth."
+  },
+  {
+    "id": "mono-038",
+    "category": "abstract",
+    "level": "B2",
+    "prompt": "What makes a good mentor, and what have you learned from one?",
+    "prep_seconds": 20,
+    "speak_seconds": 90,
+    "key_points": [
+      "One quality that actually matters",
+      "A specific behaviour your mentor showed",
+      "What changed in your work as a result",
+      "How you pass that on"
+    ],
+    "useful_phrases": [
+      "A good mentor is someone who...",
+      "Mine was good at...",
+      "What stuck with me was...",
+      "I try to pass that on by..."
+    ],
+    "common_pitfall": "Generic praise such as 'he was very kind' with no concrete behaviour or effect on your work."
+  },
+  {
+    "id": "mono-039",
+    "category": "abstract",
+    "level": "C1",
+    "prompt": "What cultural differences have you noticed working across countries, and how do you handle them?",
+    "prep_seconds": 30,
+    "speak_seconds": 120,
+    "key_points": [
+      "One or two specific differences in communication or hierarchy",
+      "How those differences showed up in a real situation",
+      "What you changed in your own behaviour",
+      "Why stereotyping is a trap"
+    ],
+    "useful_phrases": [
+      "One difference I've noticed is...",
+      "I've learned to...",
+      "It would be a mistake to...",
+      "What helps is..."
+    ],
+    "common_pitfall": "Stereotyping whole cultures, as in 'Europeans are direct', instead of describing a situation and how you adapted."
+  },
+  {
+    "id": "mono-040",
+    "category": "abstract",
+    "level": "C1",
+    "prompt": "Does hard work guarantee success, or is luck more important?",
+    "prep_seconds": 30,
+    "speak_seconds": 120,
+    "key_points": [
+      "Define what success means in this context",
+      "Why hard work is necessary but not sufficient",
+      "The role of timing, opportunity and networks",
+      "What you can still control"
+    ],
+    "useful_phrases": [
+      "Hard work is necessary but not sufficient.",
+      "I'd distinguish between...",
+      "The honest answer is...",
+      "What you control is..."
+    ],
+    "common_pitfall": "Choosing one side absolutely and offering no personal evidence; the examiner is testing nuance, not a motivational speech."
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "personas": [
+    {
+      "id": "hr",
+      "name": "Sarah (HR)",
+      "style": "warm but probing, asks about motivation and fit",
+      "voice": "en-US-AvaMultilingualNeural"
+    },
+    {
+      "id": "hiring_manager",
+      "name": "David (Hiring Manager)",
+      "style": "direct, technical, challenges your answers with follow-ups",
+      "voice": "en-GB-RyanNeural"
+    },
+    {
+      "id": "skip_level",
+      "name": "Priya (Director)",
+      "style": "fast, high-level, interrupts with 'but why'",
+      "voice": "en-IN-PriyaNeural"
+    }
+  ],
+  "opening": "Hi, thanks for making the time today. To start, could you walk me through your background in about a minute?",
+  "ladder": [
+    {
+      "stage": "warmup",
+      "questions": [
+        "Tell me a little about yourself and what you're doing now.",
+        "What attracted you to this role?",
+        "Have you worked with distributed teams before?",
+        "What does a good working day look like for you?",
+        "Is there anything on your CV you'd like to explain before we go deeper?"
+      ]
+    },
+    {
+      "stage": "background",
+      "questions": [
+        "Walk me through the last two or three years of your career and the decisions behind them.",
+        "Which project are you proudest of, and what was your specific contribution?",
+        "Tell me about a time you had to move from one technology stack to another.",
+        "Why are you looking to leave your current role?"
+      ]
+    },
+    {
+      "stage": "technical",
+      "questions": [
+        "Design a service that ingests events from thousands of devices and exposes a summary API. What are the main components?",
+        "How would you diagnose a production API that is fast for most users but slow for a small group?",
+        "Talk me through how you would review a pull request that changes a critical payment path.",
+        "How do you decide between a monolith and microservices for a new product?",
+        "You inherit a codebase with no tests. What do you do in the first month?"
+      ]
+    },
+    {
+      "stage": "behavioral",
+      "questions": [
+        "Tell me about a time you disagreed with a senior engineer. How did it end?",
+        "Describe a project that failed or missed its target. What was your part in it?",
+        "How have you handled a teammate whose work was consistently below standard?",
+        "Tell me about a time you had to deliver under a deadline you knew was unrealistic.",
+        "Give me an example of feedback that changed how you work."
+      ]
+    },
+    {
+      "stage": "challenge",
+      "questions": [
+        "You have two weeks and half the people you need. What do you cut?",
+        "Your manager asks you to ship a feature you believe is unsafe. What do you say?",
+        "A client insists on a requirement that will double the cost. How do you handle it?",
+        "You are new to the team and your first design is rejected. What do you do next?",
+        "Your best engineer resigns in the middle of a release. What is your plan?"
+      ]
+    },
+    {
+      "stage": "closing",
+      "questions": [
+        "What questions do you have for us?",
+        "Is there anything you'd like to add that we haven't covered?",
+        "What would make you turn this role down?",
+        "How would you decide between two offers?"
+      ]
+    }
+  ],
+  "follow_up_stems": [
+    "You mentioned X. Can you be more specific about your own contribution?",
+    "What was the hardest part of that, and what did you do about it?",
+    "Who else was involved, and how did you influence them?",
+    "What would you do differently if you ran that project again?",
+    "You said X worked well. How did you measure that?",
+    "Can you give me a concrete example rather than a general principle?",
+    "What was the trade-off you accepted, and who owned it?",
+    "How did you know the problem was actually solved?",
+    "What did your manager or the client say about the outcome?",
+    "Let me push back on that. What if the opposite were true?"
+  ],
+  "red_flags": [
+    "Answers every question with we and never I, so the panel cannot tell what the candidate actually did.",
+    "Claims a project succeeded without naming a metric, a date or a consequence.",
+    "Blames teammates, clients or the previous manager for every failure.",
+    "Cannot explain a basic design trade-off in their own words.",
+    "Says I don't know and stops, instead of describing how they would find out.",
+    "Exaggerates experience that the follow-up questions immediately contradict.",
+    "Talks over the interviewer and ignores clarifying questions.",
+    "Has no questions about the team, the product or how success is measured."
+  ]
+}

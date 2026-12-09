@@ -1,0 +1,331 @@
+[
+  {
+    "id": "p_cda35e16",
+    "title": "介绍你所在的城市",
+    "audience": "a visiting client with one free day",
+    "outline": "A visitor has one free day in your city. Take ten minutes to introduce the city and what they should do.",
+    "sections": [
+      {
+        "label": "Opening / hook",
+        "target_sec": 60,
+        "notes": "名字 + 一句话价值 + 今天讲三件事"
+      },
+      {
+        "label": "Why it matters",
+        "target_sec": 120,
+        "notes": "客户的问题、痛点、为什么现在"
+      },
+      {
+        "label": "How it works",
+        "target_sec": 240,
+        "notes": "方案/内容主体，最好有 2-3 个具体细节"
+      },
+      {
+        "label": "Proof",
+        "target_sec": 120,
+        "notes": "数字、案例、对比"
+      },
+      {
+        "label": "Close & next step",
+        "target_sec": 60,
+        "notes": "总结一句话 + 明确的下一步"
+      }
+    ],
+    "target_total": 600,
+    "updated": 1796593059.715072,
+    "key_points": [
+      "where the city is and one fact that makes it distinctive",
+      "the history or reason the city grew",
+      "what the city is like for business and for daily life",
+      "two or three places worth visiting and why",
+      "food the visitor must try",
+      "practical tips: transport, timing, safety, weather",
+      "one thing you personally love about it"
+    ],
+    "source": "builtin",
+    "brief": "一位访客在你的城市有一天自由时间，用 10 分钟介绍这座城市和该怎么玩。",
+    "prompt_id": "pp_city"
+  },
+  {
+    "id": "p_b8be5832",
+    "title": "介绍一道菜：牛扒",
+    "audience": "clients at a business dinner",
+    "outline": "You are hosting a client dinner. Take ten minutes to explain how to choose, cook and serve a good steak.",
+    "sections": [
+      {
+        "label": "Opening / hook",
+        "target_sec": 60,
+        "notes": "名字 + 一句话价值 + 今天讲三件事"
+      },
+      {
+        "label": "Why it matters",
+        "target_sec": 120,
+        "notes": "客户的问题、痛点、为什么现在"
+      },
+      {
+        "label": "How it works",
+        "target_sec": 240,
+        "notes": "方案/内容主体，最好有 2-3 个具体细节"
+      },
+      {
+        "label": "Proof",
+        "target_sec": 120,
+        "notes": "数字、案例、对比"
+      },
+      {
+        "label": "Close & next step",
+        "target_sec": 60,
+        "notes": "总结一句话 + 明确的下一步"
+      }
+    ],
+    "target_total": 600,
+    "updated": 1796593221.8359442,
+    "key_points": [
+      "what makes a good cut: marbling, grade, origin, thickness",
+      "how to choose at the counter or on a menu",
+      "doneness levels and how to order them (rare to well done)",
+      "the cooking method: dry surface, hard sear, rest before cutting",
+      "seasoning and butter / sauce",
+      "how to serve and what to pair with it",
+      "one common mistake people make at home"
+    ],
+    "source": "builtin",
+    "brief": "客户晚宴上，用 10 分钟讲清楚一块好牛排：怎么选、怎么做、怎么吃。",
+    "prompt_id": "pp_steak"
+  },
+  {
+    "id": "p_52fe8f6b",
+    "title": "介绍一道菜：牛扒",
+    "audience": "clients at a business dinner",
+    "outline": "You are hosting a client dinner. Take ten minutes to explain how to choose, cook and serve a good steak.",
+    "sections": [
+      {
+        "label": "Opening / hook",
+        "target_sec": 60,
+        "notes": "名字 + 一句话价值 + 今天讲三件事"
+      },
+      {
+        "label": "Why it matters",
+        "target_sec": 120,
+        "notes": "客户的问题、痛点、为什么现在"
+      },
+      {
+        "label": "How it works",
+        "target_sec": 240,
+        "notes": "方案/内容主体，最好有 2-3 个具体细节"
+      },
+      {
+        "label": "Proof",
+        "target_sec": 120,
+        "notes": "数字、案例、对比"
+      },
+      {
+        "label": "Close & next step",
+        "target_sec": 60,
+        "notes": "总结一句话 + 明确的下一步"
+      }
+    ],
+    "target_total": 600,
+    "updated": 1796593249.1154497,
+    "key_points": [
+      "what makes a good cut: marbling, grade, origin, thickness",
+      "how to choose at the counter or on a menu",
+      "doneness levels and how to order them (rare to well done)",
+      "the cooking method: dry surface, hard sear, rest before cutting",
+      "seasoning and butter / sauce",
+      "how to serve and what to pair with it",
+      "one common mistake people make at home"
+    ],
+    "source": "builtin",
+    "brief": "客户晚宴上，用 10 分钟讲清楚一块好牛排：怎么选、怎么做、怎么吃。",
+    "prompt_id": "pp_steak"
+  },
+  {
+    "id": "p_9c65acfa",
+    "title": "介绍你所在的城市",
+    "audience": "a visiting client with one free day",
+    "outline": "A visitor has one free day in your city. Take ten minutes to introduce the city and what they should do.",
+    "sections": [
+      {
+        "label": "Opening / hook",
+        "target_sec": 60,
+        "notes": "名字 + 一句话价值 + 今天讲三件事"
+      },
+      {
+        "label": "Why it matters",
+        "target_sec": 120,
+        "notes": "客户的问题、痛点、为什么现在"
+      },
+      {
+        "label": "How it works",
+        "target_sec": 240,
+        "notes": "方案/内容主体，最好有 2-3 个具体细节"
+      },
+      {
+        "label": "Proof",
+        "target_sec": 120,
+        "notes": "数字、案例、对比"
+      },
+      {
+        "label": "Close & next step",
+        "target_sec": 60,
+        "notes": "总结一句话 + 明确的下一步"
+      }
+    ],
+    "target_total": 600,
+    "updated": 1796593311.0299075,
+    "key_points": [
+      "where the city is and one fact that makes it distinctive",
+      "the history or reason the city grew",
+      "what the city is like for business and for daily life",
+      "two or three places worth visiting and why",
+      "food the visitor must try",
+      "practical tips: transport, timing, safety, weather",
+      "one thing you personally love about it"
+    ],
+    "source": "builtin",
+    "brief": "一位访客在你的城市有一天自由时间，用 10 分钟介绍这座城市和该怎么玩。",
+    "prompt_id": "pp_city"
+  },
+  {
+    "id": "p_fe027ed7",
+    "title": "介绍一道菜：牛扒",
+    "audience": "clients at a business dinner",
+    "outline": "You are hosting a client dinner. Take ten minutes to explain how to choose, cook and serve a good steak.",
+    "sections": [
+      {
+        "label": "Opening / hook",
+        "target_sec": 60,
+        "notes": "名字 + 一句话价值 + 今天讲三件事"
+      },
+      {
+        "label": "Why it matters",
+        "target_sec": 120,
+        "notes": "客户的问题、痛点、为什么现在"
+      },
+      {
+        "label": "How it works",
+        "target_sec": 240,
+        "notes": "方案/内容主体，最好有 2-3 个具体细节"
+      },
+      {
+        "label": "Proof",
+        "target_sec": 120,
+        "notes": "数字、案例、对比"
+      },
+      {
+        "label": "Close & next step",
+        "target_sec": 60,
+        "notes": "总结一句话 + 明确的下一步"
+      }
+    ],
+    "target_total": 600,
+    "updated": 1796593466.1242156,
+    "key_points": [
+      "what makes a good cut: marbling, grade, origin, thickness",
+      "how to choose at the counter or on a menu",
+      "doneness levels and how to order them (rare to well done)",
+      "the cooking method: dry surface, hard sear, rest before cutting",
+      "seasoning and butter / sauce",
+      "how to serve and what to pair with it",
+      "one common mistake people make at home"
+    ],
+    "source": "builtin",
+    "brief": "客户晚宴上，用 10 分钟讲清楚一块好牛排：怎么选、怎么做、怎么吃。",
+    "prompt_id": "pp_steak"
+  },
+  {
+    "id": "p_ec87b8d0",
+    "title": "介绍你所在的城市",
+    "audience": "a visiting client with one free day",
+    "outline": "A visitor has one free day in your city. Take ten minutes to introduce the city and what they should do.",
+    "sections": [
+      {
+        "label": "Opening / hook",
+        "target_sec": 60,
+        "notes": "名字 + 一句话价值 + 今天讲三件事"
+      },
+      {
+        "label": "Why it matters",
+        "target_sec": 120,
+        "notes": "客户的问题、痛点、为什么现在"
+      },
+      {
+        "label": "How it works",
+        "target_sec": 240,
+        "notes": "方案/内容主体，最好有 2-3 个具体细节"
+      },
+      {
+        "label": "Proof",
+        "target_sec": 120,
+        "notes": "数字、案例、对比"
+      },
+      {
+        "label": "Close & next step",
+        "target_sec": 60,
+        "notes": "总结一句话 + 明确的下一步"
+      }
+    ],
+    "target_total": 600,
+    "updated": 1796714201.2208622,
+    "key_points": [
+      "where the city is and one fact that makes it distinctive",
+      "the history or reason the city grew",
+      "what the city is like for business and for daily life",
+      "two or three places worth visiting and why",
+      "food the visitor must try",
+      "practical tips: transport, timing, safety, weather",
+      "one thing you personally love about it"
+    ],
+    "source": "builtin",
+    "brief": "一位访客在你的城市有一天自由时间，用 10 分钟介绍这座城市和该怎么玩。",
+    "prompt_id": "pp_city"
+  },
+  {
+    "id": "p_b0321527",
+    "title": "介绍你所在的城市",
+    "audience": "a visiting client with one free day",
+    "outline": "A visitor has one free day in your city. Take ten minutes to introduce the city and what they should do.",
+    "sections": [
+      {
+        "label": "Opening / hook",
+        "target_sec": 60,
+        "notes": "名字 + 一句话价值 + 今天讲三件事"
+      },
+      {
+        "label": "Why it matters",
+        "target_sec": 120,
+        "notes": "客户的问题、痛点、为什么现在"
+      },
+      {
+        "label": "How it works",
+        "target_sec": 240,
+        "notes": "方案/内容主体，最好有 2-3 个具体细节"
+      },
+      {
+        "label": "Proof",
+        "target_sec": 120,
+        "notes": "数字、案例、对比"
+      },
+      {
+        "label": "Close & next step",
+        "target_sec": 60,
+        "notes": "总结一句话 + 明确的下一步"
+      }
+    ],
+    "target_total": 600,
+    "updated": 1796715112.7211468,
+    "key_points": [
+      "where the city is and one fact that makes it distinctive",
+      "the history or reason the city grew",
+      "what the city is like for business and for daily life",
+      "two or three places worth visiting and why",
+      "food the visitor must try",
+      "practical tips: transport, timing, safety, weather",
+      "one thing you personally love about it"
+    ],
+    "source": "builtin",
+    "brief": "一位访客在你的城市有一天自由时间，用 10 分钟介绍这座城市和该怎么玩。",
+    "prompt_id": "pp_city"
+  }
+]

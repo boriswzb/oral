@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oral Exam Console · 口语考场</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="rail">
+    <div class="brand"><div class="mark">O</div>
+      <div><b>Oral</b><span>45-min exam console</span></div>
+    </div>
+    <nav class="nav" id="nav">
+      <button data-view="home" class="on"><i>◆</i>训练台</button>
+      <button data-view="retell"><i>◉</i>听力复述<em>10′</em></button>
+      <button data-view="pitch"><i>▤</i>宣讲<em>15′</em></button>
+      <button data-view="qa"><i>☰</i>客户问答<em>15′</em></button>
+      <button data-view="records"><i>↗</i>记录</button>
+      <button data-view="library"><i>⌸</i>素材库</button>
+      <button data-view="vocab"><i>✎</i>生词本<em id="vocabCount"></em></button>
+    </nav>
+    <div class="rail-foot">
+      <div class="me" id="meBar" hidden>
+        <span id="meName"></span>
+        <button class="link" id="logoutBtn" style="padding:2px 0;font-size:12px">退出</button>
+      </div>
+      <button class="link" data-view="settings"><i>⚙</i>设置</button>
+      <div class="status" id="status">…</div>
+    </div>
+  </aside>
+
+  <main class="main" id="main"></main>
+</div>
+
+<div class="modal" id="modal" hidden><div class="modal-box" id="modalBox"></div></div>
+<div class="toast" id="toast"></div>
+<audio id="player" hidden></audio>
+<script src="/static/app.js"></script>
+</body>
+</html>

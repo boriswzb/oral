@@ -1,0 +1,853 @@
+[
+  {
+    "id": "sha-001",
+    "focus": "th",
+    "text": "I think the third Thursday of this month works for the team.",
+    "target_words": [
+      "think",
+      "third",
+      "Thursday",
+      "month"
+    ],
+    "tip": "Put your tongue tip lightly between your teeth for /θ/ and let the air hiss over it."
+  },
+  {
+    "id": "sha-002",
+    "focus": "th",
+    "text": "I thought the monthly report was thorough, but they need three more things.",
+    "target_words": [
+      "thought",
+      "monthly",
+      "thorough",
+      "three"
+    ],
+    "tip": "Keep the tongue forward on every /θ/; do not let it pull back into an /s/."
+  },
+  {
+    "id": "sha-003",
+    "focus": "th",
+    "text": "Could you thank the author for the three thoughtful comments on Thursday?",
+    "target_words": [
+      "thank",
+      "author",
+      "thoughtful",
+      "Thursday"
+    ],
+    "tip": "For voiced /ð/ in 'the', keep the tongue in the same place but add voice."
+  },
+  {
+    "id": "sha-004",
+    "focus": "th",
+    "text": "Both paths through the north side are worth checking this afternoon.",
+    "target_words": [
+      "Both",
+      "through",
+      "north",
+      "worth"
+    ],
+    "tip": "Do not stop the airflow on 'both', 'through' or 'north'; let /θ/ finish cleanly."
+  },
+  {
+    "id": "sha-005",
+    "focus": "th",
+    "text": "Neither the client nor the team thinks the new method is worth the risk.",
+    "target_words": [
+      "Neither",
+      "thinks",
+      "method",
+      "worth"
+    ],
+    "tip": "Make the middle sound of 'neither' a buzzing /ð/, then keep the tongue forward for 'thinks'."
+  },
+  {
+    "id": "sha-006",
+    "focus": "th",
+    "text": "Something in the third paragraph seems rather theoretical to me.",
+    "target_words": [
+      "Something",
+      "third",
+      "theoretical"
+    ],
+    "tip": "Practise 'some-thing' slowly, then link the two parts without a pause."
+  },
+  {
+    "id": "sha-007",
+    "focus": "th",
+    "text": "He said the weather would clear, so I think we should go together.",
+    "target_words": [
+      "the",
+      "weather",
+      "think",
+      "together"
+    ],
+    "tip": "Alternate voiced /ð/ in 'weather' with voiceless /θ/ in 'think' to feel the difference."
+  },
+  {
+    "id": "sha-008",
+    "focus": "v_w",
+    "text": "We will review the very wide version before Friday's video call.",
+    "target_words": [
+      "review",
+      "very",
+      "wide",
+      "video"
+    ],
+    "tip": "For /v/, touch your top teeth to your lower lip; for /w/, round both lips."
+  },
+  {
+    "id": "sha-009",
+    "focus": "v_w",
+    "text": "Victor wants to avoid wasting time on a service we may never use.",
+    "target_words": [
+      "Victor",
+      "avoid",
+      "wasting",
+      "never"
+    ],
+    "tip": "Do not let /v/ become /w/; keep the lip and teeth contact visible in a mirror."
+  },
+  {
+    "id": "sha-010",
+    "focus": "v_w",
+    "text": "Would you be willing to walk me through where the value lies?",
+    "target_words": [
+      "Would",
+      "willing",
+      "walk",
+      "value"
+    ],
+    "tip": "Keep /w/ short and rounded, then release into the vowel without an extra 'uh'."
+  },
+  {
+    "id": "sha-011",
+    "focus": "v_w",
+    "text": "The vendor will provide a new invoice whenever we request one.",
+    "target_words": [
+      "vendor",
+      "provide",
+      "invoice",
+      "whenever"
+    ],
+    "tip": "Finish 'provide' with a clear /v/, then start 'a' immediately to keep the rhythm."
+  },
+  {
+    "id": "sha-012",
+    "focus": "v_w",
+    "text": "Every witness gave a vivid account of what happened on the way.",
+    "target_words": [
+      "Every",
+      "witness",
+      "vivid",
+      "way"
+    ],
+    "tip": "For 'vivid', make both /v/ sounds with the same lip-teeth position."
+  },
+  {
+    "id": "sha-013",
+    "focus": "v_w",
+    "text": "We were aware of the risk, but we moved forward with the launch.",
+    "target_words": [
+      "were",
+      "aware",
+      "moved",
+      "forward"
+    ],
+    "tip": "Round your lips for 'were' and 'forward', but use teeth on lip for 'moved'."
+  },
+  {
+    "id": "sha-014",
+    "focus": "v_w",
+    "text": "Vera believes we should invite everyone who worked on the project.",
+    "target_words": [
+      "Vera",
+      "believes",
+      "invite",
+      "everyone"
+    ],
+    "tip": "Hold the /v/ in 'Vera' for a moment before the vowel so it is clearly not a /w/."
+  },
+  {
+    "id": "sha-015",
+    "focus": "l_n",
+    "text": "I'll need a little more information before I can finalize the plan.",
+    "target_words": [
+      "need",
+      "little",
+      "finalize",
+      "plan"
+    ],
+    "tip": "For /l/, touch the ridge behind your top teeth; for /n/, keep the tongue there and send air through your nose."
+  },
+  {
+    "id": "sha-016",
+    "focus": "l_n",
+    "text": "Lenny and Nina will handle the loan agreement early next week.",
+    "target_words": [
+      "Lenny",
+      "Nina",
+      "loan",
+      "next"
+    ],
+    "tip": "Make the first sound of 'Lenny' a light /l/, not an /n/."
+  },
+  {
+    "id": "sha-017",
+    "focus": "l_n",
+    "text": "Please let me know if the new line is still running normally.",
+    "target_words": [
+      "know",
+      "new",
+      "line",
+      "normally"
+    ],
+    "tip": "Do not drop the final /n/ in 'running' and 'normally'; let the nasal finish."
+  },
+  {
+    "id": "sha-018",
+    "focus": "l_n",
+    "text": "All nine lines were online, but only one of them looked stable.",
+    "target_words": [
+      "nine",
+      "lines",
+      "online",
+      "only"
+    ],
+    "tip": "Say 'all nine lines' slowly, keeping the dark /l/ at the end of 'all'."
+  },
+  {
+    "id": "sha-019",
+    "focus": "l_n",
+    "text": "Neil will call London as soon as the final numbers are ready.",
+    "target_words": [
+      "Neil",
+      "call",
+      "London",
+      "numbers"
+    ],
+    "tip": "For the dark /l/ in 'call', raise the back of your tongue without adding a vowel."
+  },
+  {
+    "id": "sha-020",
+    "focus": "l_n",
+    "text": "She finally learned how to balance a heavy workload and a newborn baby.",
+    "target_words": [
+      "finally",
+      "learned",
+      "balance",
+      "newborn"
+    ],
+    "tip": "Keep the /n/ in 'balance' nasal and the /l/ in 'learned' light and quick."
+  },
+  {
+    "id": "sha-021",
+    "focus": "l_n",
+    "text": "The legal team will examine the original contract and the new loan on Monday.",
+    "target_words": [
+      "legal",
+      "original",
+      "loan",
+      "Monday"
+    ],
+    "tip": "Practise 'original' as four clear syllables without swallowing the final /l/."
+  },
+  {
+    "id": "sha-022",
+    "focus": "r_l",
+    "text": "Our regional lead will review the latest proposal on Thursday.",
+    "target_words": [
+      "regional",
+      "lead",
+      "review",
+      "latest"
+    ],
+    "tip": "For /r/, curl the tongue back without touching the roof of your mouth."
+  },
+  {
+    "id": "sha-023",
+    "focus": "r_l",
+    "text": "The real challenge is rolling out the tool without losing reliability.",
+    "target_words": [
+      "real",
+      "rolling",
+      "reliability",
+      "tool"
+    ],
+    "tip": "Keep /r/ in 'rolling' smooth and do not replace it with /l/ or a tapped /r/."
+  },
+  {
+    "id": "sha-024",
+    "focus": "r_l",
+    "text": "Lily and Raj will share the results at the global launch.",
+    "target_words": [
+      "Lily",
+      "Raj",
+      "results",
+      "global"
+    ],
+    "tip": "Contrast the light /l/ in 'Lily' with the /r/ in 'Raj' in the same breath."
+  },
+  {
+    "id": "sha-025",
+    "focus": "r_l",
+    "text": "Please reply to Laura before the final round of interviews.",
+    "target_words": [
+      "reply",
+      "Laura",
+      "final",
+      "round"
+    ],
+    "tip": "For 'Laura', start with /l/ and move straight into the vowel, not an /r/."
+  },
+  {
+    "id": "sha-026",
+    "focus": "r_l",
+    "text": "Reliable rail links really matter for local suppliers.",
+    "target_words": [
+      "Reliable",
+      "rail",
+      "really",
+      "local"
+    ],
+    "tip": "Say 'rail' and 'local' back to back to feel the tongue move between /r/ and /l/."
+  },
+  {
+    "id": "sha-027",
+    "focus": "r_l",
+    "text": "The client would rather resolve the issue locally than escalate it.",
+    "target_words": [
+      "rather",
+      "resolve",
+      "locally",
+      "escalate"
+    ],
+    "tip": "Do not replace /r/ with /l/ in 'rather'; keep the tongue away from the ridge."
+  },
+  {
+    "id": "sha-028",
+    "focus": "r_l",
+    "text": "Early results are already clearing the way for a larger rollout.",
+    "target_words": [
+      "Early",
+      "results",
+      "larger",
+      "rollout"
+    ],
+    "tip": "Link 'larger rollout' smoothly, keeping both /r/ sounds light."
+  },
+  {
+    "id": "sha-029",
+    "focus": "final_consonants",
+    "text": "We need to send the report and check the last update.",
+    "target_words": [
+      "need",
+      "send",
+      "check",
+      "last"
+    ],
+    "tip": "Release the final /d/, /t/ and /k/ clearly; do not add an 'uh' after them."
+  },
+  {
+    "id": "sha-030",
+    "focus": "final_consonants",
+    "text": "Could you ask the client about the exact date and time?",
+    "target_words": [
+      "ask",
+      "exact",
+      "date",
+      "time"
+    ],
+    "tip": "Hold the final /k/ in 'ask' and the /t/ in 'exact' rather than dropping them."
+  },
+  {
+    "id": "sha-031",
+    "focus": "final_consonants",
+    "text": "I think the project is almost complete, but please check the build.",
+    "target_words": [
+      "project",
+      "complete",
+      "check",
+      "build"
+    ],
+    "tip": "Finish 'project' with /kt/ and 'complete' with /t/; both often disappear in fast speech."
+  },
+  {
+    "id": "sha-032",
+    "focus": "final_consonants",
+    "text": "He kept the receipt and packed the laptop in his bag.",
+    "target_words": [
+      "kept",
+      "receipt",
+      "packed",
+      "bag"
+    ],
+    "tip": "Make the /pt/ cluster in 'kept' crisp, and release the final /p/ in 'laptop'."
+  },
+  {
+    "id": "sha-033",
+    "focus": "final_consonants",
+    "text": "Most of the tests passed, but the last one failed.",
+    "target_words": [
+      "Most",
+      "passed",
+      "last",
+      "failed"
+    ],
+    "tip": "Keep the /st/ at the end of 'most' and 'last' short but audible."
+  },
+  {
+    "id": "sha-034",
+    "focus": "final_consonants",
+    "text": "Please draft the list and send it to the admin team.",
+    "target_words": [
+      "draft",
+      "list",
+      "send",
+      "admin"
+    ],
+    "tip": "End 'draft' with /ft/ and 'list' with /st/; let the air finish the sound."
+  },
+  {
+    "id": "sha-035",
+    "focus": "final_consonants",
+    "text": "She stopped the car, locked the door, and walked up the steps.",
+    "target_words": [
+      "stopped",
+      "locked",
+      "walked",
+      "steps"
+    ],
+    "tip": "Do not drop the /t/ in 'stopped' or the /kt/ in 'locked'; keep the past tense audible."
+  },
+  {
+    "id": "sha-036",
+    "focus": "consonant_clusters",
+    "text": "Please ask the team to stretch the sprint by three days.",
+    "target_words": [
+      "ask",
+      "stretch",
+      "sprint",
+      "three"
+    ],
+    "tip": "Keep the consonants in 'stretch' tight; do not say 's-tuh-rech'."
+  },
+  {
+    "id": "sha-037",
+    "focus": "consonant_clusters",
+    "text": "The project plan was strict about the risk and cost estimates.",
+    "target_words": [
+      "plan",
+      "strict",
+      "risk",
+      "cost"
+    ],
+    "tip": "Start 'strict' with /str/ as one smooth movement, not three separate sounds."
+  },
+  {
+    "id": "sha-038",
+    "focus": "consonant_clusters",
+    "text": "Could you explain the script and describe the next steps?",
+    "target_words": [
+      "explain",
+      "script",
+      "describe",
+      "steps"
+    ],
+    "tip": "For 'script', hold /skr/ together and release the final /pt/ clearly."
+  },
+  {
+    "id": "sha-039",
+    "focus": "consonant_clusters",
+    "text": "Strong results often start with a simple, structured plan.",
+    "target_words": [
+      "Strong",
+      "results",
+      "start",
+      "structured"
+    ],
+    "tip": "Begin 'strong' with /str/ and keep your jaw steady through the cluster."
+  },
+  {
+    "id": "sha-040",
+    "focus": "consonant_clusters",
+    "text": "The consultant asked for a quick update on the global launch.",
+    "target_words": [
+      "consultant",
+      "asked",
+      "quick",
+      "global"
+    ],
+    "tip": "Make the /ks/ in 'asked' and the /kw/ in 'quick' without adding a vowel."
+  },
+  {
+    "id": "sha-041",
+    "focus": "consonant_clusters",
+    "text": "Please print six copies of the slides and bring them to the desk.",
+    "target_words": [
+      "print",
+      "six",
+      "slides",
+      "bring"
+    ],
+    "tip": "Practise 'print six slides' slowly, then speed up without losing the /nt/ and /ks/."
+  },
+  {
+    "id": "sha-042",
+    "focus": "consonant_clusters",
+    "text": "Experts suggest we test the system under stress before launch.",
+    "target_words": [
+      "Experts",
+      "test",
+      "system",
+      "stress"
+    ],
+    "tip": "Keep the /ksp/ at the start of 'experts' and the /str/ in 'stress' clean but connected."
+  },
+  {
+    "id": "sha-043",
+    "focus": "ed_endings",
+    "text": "We discussed the issue, agreed on a fix, and updated the plan.",
+    "target_words": [
+      "discussed",
+      "agreed",
+      "updated"
+    ],
+    "tip": "Use /t/ after 'discussed', /d/ after 'agreed', and /ɪd/ after 'updated'."
+  },
+  {
+    "id": "sha-044",
+    "focus": "ed_endings",
+    "text": "The team worked late, tested the build, and shipped it on Friday.",
+    "target_words": [
+      "worked",
+      "tested",
+      "shipped"
+    ],
+    "tip": "Do not drop the past-tense endings; they carry the timeline of the whole sentence."
+  },
+  {
+    "id": "sha-045",
+    "focus": "ed_endings",
+    "text": "She asked for help, waited politely, and then called again.",
+    "target_words": [
+      "asked",
+      "waited",
+      "called"
+    ],
+    "tip": "Add a syllable only for 'waited'; 'asked' and 'called' stay one syllable."
+  },
+  {
+    "id": "sha-046",
+    "focus": "ed_endings",
+    "text": "We collected the data, checked the results, and presented them clearly.",
+    "target_words": [
+      "collected",
+      "checked",
+      "presented"
+    ],
+    "tip": "End 'checked' with /kt/ and 'presented' with /tɪd/, keeping both distinct."
+  },
+  {
+    "id": "sha-047",
+    "focus": "ed_endings",
+    "text": "Everyone seemed pleased, but nobody mentioned the delayed payment.",
+    "target_words": [
+      "seemed",
+      "pleased",
+      "mentioned",
+      "delayed"
+    ],
+    "tip": "Keep the /d/ in 'seemed' and 'pleased' light but present, and do not drop the /d/ in 'mentioned'."
+  },
+  {
+    "id": "sha-048",
+    "focus": "ed_endings",
+    "text": "The manager approved the budget and confirmed the start date.",
+    "target_words": [
+      "approved",
+      "confirmed"
+    ],
+    "tip": "Finish 'approved' with /vd/ and 'confirmed' with /md/, without adding a vowel."
+  },
+  {
+    "id": "sha-049",
+    "focus": "vowels",
+    "text": "The team needs to leave by nine if we want to beat the traffic.",
+    "target_words": [
+      "team",
+      "leave",
+      "nine",
+      "beat"
+    ],
+    "tip": "Stretch the long /iː/ in 'team' and 'leave'; keep it tense, not relaxed."
+  },
+  {
+    "id": "sha-050",
+    "focus": "vowels",
+    "text": "Please sit in this seat and fill in the sheet before you leave.",
+    "target_words": [
+      "sit",
+      "seat",
+      "fill",
+      "sheet"
+    ],
+    "tip": "Make 'sit' short and relaxed, 'seat' long and tense, and hold the contrast."
+  },
+  {
+    "id": "sha-051",
+    "focus": "vowels",
+    "text": "He bought a boat and wrote a short note about the cost.",
+    "target_words": [
+      "bought",
+      "boat",
+      "wrote",
+      "note"
+    ],
+    "tip": "Round your lips for /əʊ/ in 'boat' and 'note' and keep it long."
+  },
+  {
+    "id": "sha-052",
+    "focus": "vowels",
+    "text": "The staff had a laugh when the rough draft arrived.",
+    "target_words": [
+      "staff",
+      "laugh",
+      "rough",
+      "draft"
+    ],
+    "tip": "Open your mouth wide for the vowel in 'staff' and 'laugh' (British /ɑː/, American /æ/)."
+  },
+  {
+    "id": "sha-053",
+    "focus": "vowels",
+    "text": "We should check the ship and make sure the sheep are safe.",
+    "target_words": [
+      "ship",
+      "sheep",
+      "safe"
+    ],
+    "tip": "Keep 'ship' short and 'sheep' long; the difference is length, not just the consonant."
+  },
+  {
+    "id": "sha-054",
+    "focus": "vowels",
+    "text": "Her new role will involve a lot of global travel and late calls.",
+    "target_words": [
+      "role",
+      "involve",
+      "travel",
+      "late"
+    ],
+    "tip": "Round the /əʊ/ in 'role' and keep the /æ/ in 'travel' open and front."
+  },
+  {
+    "id": "sha-055",
+    "focus": "linking",
+    "text": "I need a bit of advice about an urgent issue.",
+    "target_words": [
+      "need a",
+      "bit of",
+      "advice about",
+      "an urgent"
+    ],
+    "tip": "Join the final consonant to the next vowel, as in 'nee-da' and 'bi-tov'."
+  },
+  {
+    "id": "sha-056",
+    "focus": "linking",
+    "text": "Could you take a look at it and send it over?",
+    "target_words": [
+      "take a",
+      "look at it",
+      "send it over"
+    ],
+    "tip": "Link 'look-at-it' as one smooth unit without pausing between the words."
+  },
+  {
+    "id": "sha-057",
+    "focus": "linking",
+    "text": "Let me know if you want me to set up a call.",
+    "target_words": [
+      "Let me",
+      "want me",
+      "set up a"
+    ],
+    "tip": "Relax the /t/ in 'Let me' and 'want me' so the phrase sounds natural, not careful."
+  },
+  {
+    "id": "sha-058",
+    "focus": "linking",
+    "text": "She has an idea about how we can finish it on time.",
+    "target_words": [
+      "has an",
+      "idea about",
+      "finish it on"
+    ],
+    "tip": "Add a gentle /j/ glide between 'idea' and 'about' to avoid a hard stop."
+  },
+  {
+    "id": "sha-059",
+    "focus": "linking",
+    "text": "We should talk about it after the meeting on Monday.",
+    "target_words": [
+      "talk about it",
+      "after the",
+      "meeting on"
+    ],
+    "tip": "Link 'about-it' and 'meeting-on' so the sentence flows with one rhythm."
+  },
+  {
+    "id": "sha-060",
+    "focus": "linking",
+    "text": "I'll pick it up and put it in the office tomorrow.",
+    "target_words": [
+      "pick it up",
+      "put it in",
+      "in the office"
+    ],
+    "tip": "Hold the /k/ in 'pick it up' briefly and link it straight into 'it'."
+  },
+  {
+    "id": "sha-061",
+    "focus": "word_stress",
+    "text": "The project manager wants a detailed proposal by Friday.",
+    "target_words": [
+      "project",
+      "manager",
+      "detailed",
+      "proposal"
+    ],
+    "tip": "Stress the first syllable of 'project' and the second of 'proposal'; reduce the rest."
+  },
+  {
+    "id": "sha-062",
+    "focus": "word_stress",
+    "text": "Please record the meeting and send the record to the team.",
+    "target_words": [
+      "record",
+      "meeting",
+      "record",
+      "team"
+    ],
+    "tip": "The verb 'record' stresses the second syllable; the noun stresses the first."
+  },
+  {
+    "id": "sha-063",
+    "focus": "word_stress",
+    "text": "The contract is valid, but I doubt the validity of that clause.",
+    "target_words": [
+      "contract",
+      "valid",
+      "validity",
+      "clause"
+    ],
+    "tip": "Stress the first syllable of 'contract' and 'valid', but the second of 'validity'."
+  },
+  {
+    "id": "sha-064",
+    "focus": "word_stress",
+    "text": "Our product is designed to reduce the risk of failure.",
+    "target_words": [
+      "product",
+      "designed",
+      "reduce",
+      "failure"
+    ],
+    "tip": "Hit the second syllable of 'designed' and 'reduce', and the first syllable of 'failure'."
+  },
+  {
+    "id": "sha-065",
+    "focus": "word_stress",
+    "text": "Please confirm the details and contact the customer directly.",
+    "target_words": [
+      "confirm",
+      "details",
+      "contact",
+      "customer"
+    ],
+    "tip": "Stress the second syllable of 'confirm' and the first syllable of 'customer'."
+  },
+  {
+    "id": "sha-066",
+    "focus": "word_stress",
+    "text": "She is a reliable colleague with a strong technical background.",
+    "target_words": [
+      "reliable",
+      "colleague",
+      "technical",
+      "background"
+    ],
+    "tip": "Stress the second syllable of 'reliable' and the first of 'technical' and 'background'."
+  },
+  {
+    "id": "sha-067",
+    "focus": "intonation",
+    "text": "You finished the report, didn't you, although I thought it was due tomorrow.",
+    "target_words": [
+      "finished",
+      "didn't you",
+      "thought",
+      "tomorrow"
+    ],
+    "tip": "Rise on the tag question, then let your voice fall on the final clause to show surprise."
+  },
+  {
+    "id": "sha-068",
+    "focus": "intonation",
+    "text": "Would you like to join us for lunch, or do you have other plans?",
+    "target_words": [
+      "Would",
+      "lunch",
+      "or",
+      "plans"
+    ],
+    "tip": "Rise on the first option and fall on the second to make the choice clear."
+  },
+  {
+    "id": "sha-069",
+    "focus": "intonation",
+    "text": "I didn't say the project failed; I said it needed more time.",
+    "target_words": [
+      "didn't",
+      "failed",
+      "needed",
+      "time"
+    ],
+    "tip": "Stress 'didn't' and 'needed' to correct the misunderstanding without raising your voice."
+  },
+  {
+    "id": "sha-070",
+    "focus": "intonation",
+    "text": "Is it possible to move the meeting to Thursday, preferably the afternoon?",
+    "target_words": [
+      "possible",
+      "Thursday",
+      "preferably",
+      "afternoon"
+    ],
+    "tip": "Use a rising tone for the yes-no question, then a slight fall on the preference."
+  },
+  {
+    "id": "sha-071",
+    "focus": "intonation",
+    "text": "The earlier we agree on the scope, the sooner we can start.",
+    "target_words": [
+      "earlier",
+      "agree",
+      "sooner",
+      "start"
+    ],
+    "tip": "Stress both comparative words and let your voice fall at the end to sound decisive."
+  },
+  {
+    "id": "sha-072",
+    "focus": "intonation",
+    "text": "Excuse me, could you repeat that, because I didn't quite catch the number?",
+    "target_words": [
+      "Excuse",
+      "repeat",
+      "didn't",
+      "number"
+    ],
+    "tip": "Rise politely on 'repeat that' and fall on 'number' to signal a genuine request."
+  }
+]

@@ -1,0 +1,323 @@
+[
+  {
+    "id": "pp_steak",
+    "title": "介绍一道菜：牛扒",
+    "brief": "You are hosting a client dinner. Take ten minutes to explain how to choose, cook and serve a good steak.",
+    "brief_zh": "客户晚宴上，用 10 分钟讲清楚一块好牛排：怎么选、怎么做、怎么吃。",
+    "audience": "clients at a business dinner",
+    "points": [
+      "what makes a good cut: marbling, grade, origin, thickness",
+      "how to choose at the counter or on a menu",
+      "doneness levels and how to order them (rare to well done)",
+      "the cooking method: dry surface, hard sear, rest before cutting",
+      "seasoning and butter / sauce",
+      "how to serve and what to pair with it",
+      "one common mistake people make at home"
+    ],
+    "sample_en": [
+      "Good evening, everyone. Before we order, let me tell you a story. Three years ago I paid a lot for a steak in a hotel restaurant, and it came out grey, dry, and a little sad. That night I decided to learn how to do it properly. Not because I am a chef. I am not. But I travel a lot, I eat with clients a lot, and I got tired of guessing. So tonight, in ten minutes, here is the simple version. How to choose a good steak, how to cook it, and how to eat it. No fancy equipment, no restaurant kitchen. Just four things you can do at home. That is it.",
+      "Now, why does this matter? Two reasons. First, a dinner is not really about food. It is about trust. You bring a client to the table, and the evening opens the relationship or closes it. I have seen an evening go quiet because the main course was tough. Second, a steak is expensive, and most of us are guessing. The important thing is not the cut or the price. It is the marbling. Those thin white lines of fat inside the red meat. That is where flavour and juiciness live. If you see a ribeye with good marbling, buy it. It has enough fat to forgive mistakes. A tenderloin is the opposite: lean, tender, almost no fat, so it forgives nothing. Sirloin, or striploin, is the middle ground: beefy, firm, with a fat cap. The Tomahawk is that ribeye with the bone in. It looks dramatic and cooks slower. Add two minutes. If you see picanha, order it. It is the rump cap, cheap, and it tastes like a celebration. Grass-fed is leaner, more mineral. Grain-fed is sweeter, richer, more marbled. For a beginner cooking for guests, grain-fed is kinder.",
+      "Now the cooking, step by step. First, at the market. Pick a steak at least two and a half centimetres thick, three is better, because a thin steak is overcooked before the crust forms. Deep, healthy red, not brown at the edges. The fat white and firm, not yellow. Ask the butcher to cut it to order, not the one sitting in the window since morning. Second, the night before. Dry-brine it. Salt both sides with coarse salt, about one teaspoon per side for a big ribeye, put it on a rack, and leave it in the fridge, uncovered, twenty-four hours. The salt seasons it through, the surface dries, and a dry surface is what gives you a real crust. If you can, try dry-aged beef once. Twenty-eight to forty-five days in a cold room, the water leaves, the enzymes work, and you get a deep, nutty flavour. Third, take the steak out of the fridge thirty minutes before cooking. A cold centre means the outside burns before the middle is ready. Pat it dry, rub a little oil on the meat itself. Fourth, the pan. Cast iron, or any heavy bottom, heated three or four minutes until it is almost smoking. A cold pan is the number one reason for a grey steak. Sear two minutes without touching, then turn once, two minutes on the other side. Do not flip it every thirty seconds. Every flip cools the surface, and you never build the crust. That brown crust is the Maillard reaction, and that is where most of the flavour comes from. Fifth, after the flip, add a knob of butter, two crushed garlic cloves, and thyme. Tilt the pan and spoon the hot butter over the steak, again and again. That is how the edge cooks and the flavour goes in. Sixth, use a thermometer. Fifty-two to fifty-five degrees in the centre is medium rare, fifty-eight is medium, sixty-two medium well. Seventh, rest it on a warm plate, five to eight minutes. The juices need to come back into the meat, or they end up on the board. Eighth, slice it against the grain. Short fibres are tender.",
+      "Let me be honest about my own failures. The first time, I invited four friends, and I put three steaks into a pan too small. They were cold, straight from the fridge, and they were touching. The pan dropped its heat, the meat steamed instead of searing, and what came out was grey, wet, and chewy. My friends were polite about it. I learned three things that night. Take the steak out of the fridge thirty minutes early. Never crowd the pan. One steak, or two at most, and cook in batches. And do not cut it to check. All the juice ran out, and the plate was dry. Since then I have cooked this sixty or seventy times, for family and clients. When someone tells me their steak was tough, I ask three questions. Was it thick? Was the pan hot enough? Did you rest it? Nine times out of ten, it is one of those three. So it is not talent or expensive equipment. It is a few small decisions in the right order, then leaving the meat alone. A steak is simple, but it is not fast.",
+      "So, how should you eat it? On a warm plate, with coarse salt and nothing else. No sauce. You paid for the beef, so taste the beef first. Cut one slice, salt it, and give it a second. Then decide if it needs anything. Usually, it does not. And here is my question tonight. Next time you are at the market, or ordering for a client, will you look at the marbling before the price? Will you buy the thick one, salt it the night before, and rest it eight minutes? If you do, you will not need me to talk about steak. Thank you."
+    ],
+    "sample_sections": [
+      "0:00–1:00 开场钩子（60 秒）",
+      "1:00–3:00 为什么重要（120 秒）",
+      "3:00–7:00 具体怎么做（240 秒）",
+      "7:00–9:00 可信证据（120 秒）",
+      "9:00–10:00 收尾与下一步（60 秒）"
+    ],
+    "sample_title": "介绍一道菜：牛排 · 10 分钟英文宣讲稿",
+    "sample_source": "AI 撰写 · 待重点复核"
+  },
+  {
+    "id": "pp_city",
+    "title": "介绍你所在的城市",
+    "brief": "A visitor has one free day in your city. Take ten minutes to introduce the city and what they should do.",
+    "brief_zh": "一位访客在你的城市有一天自由时间，用 10 分钟介绍这座城市和该怎么玩。",
+    "audience": "a visiting client with one free day",
+    "points": [
+      "where the city is and one fact that makes it distinctive",
+      "the history or reason the city grew",
+      "what the city is like for business and for daily life",
+      "two or three places worth visiting and why",
+      "food the visitor must try",
+      "practical tips: transport, timing, safety, weather",
+      "one thing you personally love about it"
+    ],
+    "sample_en": [
+      "Hello everyone. Let me start with a question: if you could wake up in a Chinese city, which one would you choose? My answer is Chengdu. A city that has kept its name for 2,500 years. Snow-capped mountains you can see from downtown on a clear day. A cup of tea that can last until sunset. And pandas that people fly across the world to see. It is ancient, yet relaxed; it is lively, yet never in a hurry. Over the next ten minutes I will cover five things: why it is worth the trip, how to spend one day here, what to watch out for on the road, the evidence behind these claims, and finally one question for you.",
+      "So why is it worth a special trip? Chengdu is the capital of Sichuan Province, in the southwest of China, and has long been known as “the Land of Abundance”. First, this is a city that has not moved for 3,000 years and has kept its name for 2,500 years. Such cities are rare in China. Walking its streets, you are standing on layers of unbroken civilization — a sense of continuity few new cities can offer. Second, it packs four completely different experiences into one city: 3,000 years of continuous history, world-class pandas, UNESCO-recognised food, and a relaxed life under snow-capped mountains. In one trip you get culture, nature, good eating and real rest. Third, for business travellers it is efficient. The main sights are clustered downtown, so a single day covers the essentials without wasting time on the road — and it is the gateway hub of western China, so you can combine work with the city itself. Fourth, and this is what moves me most: people here do not rush you. The ease is not laziness; it is knowing how to live well. That atmosphere is contagious, and many guests tell me their pace slows down without them noticing. If your schedule is tight, half a day still works: the panda base in the morning and two hours in a teahouse in the afternoon will give you about seventy percent of the experience.",
+      "So how do you actually do it? I will break the day into three parts, then add transport, safety and weather. Morning: start at the Chengdu Research Base of Giant Panda Breeding, where it is cool and the pandas are most active; book tickets a day ahead. Then go to Kuanzhai Alleys, wander the old courtyards and sit down in a teahouse for a bowl of tea. Afternoon: visit Wuhou Shrine for Three Kingdoms culture, then eat your way along Jinli Ancient Street next door — Dan Dan noodles, Boboji and local rice cakes. Evening: enjoy the river view at Jinli or Jiuyan Bridge, and have an authentic hot pot; if time allows, take a night cruise on the river. Transport: the subway covers most sights and accepts QR-code payment, with no language problems. There are two airports, Shuangliu and Tianfu, both within an hour of downtown. Use registered ride-hailing apps rather than cars soliciting on the street, and wait for the green light. Safety: Chengdu is very safe by day. At night, avoid quiet alleys and keep your passport and phone on you; wear your backpack in front in crowds. Weather: spring and autumn are the most comfortable, summers warm, winters damp, and the weather changes fast within a day. Carry an umbrella and wear comfortable shoes — you will walk a lot. That is only a template. Give me your flight and meeting times, and I will rearrange it around your free hours.",
+      "None of this is just marketing — it can all be checked. Food: in 2010, UNESCO named Chengdu a “City of Gastronomy”, the first city in Asia. Heritage: Dujiangyan and Mount Qingcheng entered the World Heritage List in 2000, and Jinsha and Sanxingdui show 3,000 years of Shu civilization. Pandas: the Chengdu Research Base of Giant Panda Breeding is one of the world’s leading panda breeding institutions. Transport: in 2025 the two airports handled 90.2 million passengers, and by the end of that year the city had 16 metro lines covering 680.2 km. Scale: over 21 million residents, and the core city of the Chengdu-Chongqing economic circle. The latest figures are published in the city’s annual statistical bulletin. Sources: Statistical Communiqué on Chengdu’s Economic and Social Development 2025 UNESCO Creative Cities, Chengdu Monitoring Report 2017 China News Service, 28 Feb 2010: Chengdu named Asia’s first City of Gastronomy",
+      "One last personal note: what I love most about Chengdu is its ability to steal time back from a busy life. However lively the street is, you can sit down in an old teahouse with a bowl of tea and a plate of sunflower seeds, and the afternoon simply slows down. I have rarely seen that in other big cities. So if you come to Chengdu, I would keep at least one full day free. Now I would like to ask you three things: would you rather see history, eat your way around, or simply rest for a few days? When do you arrive, and how long will you stay? Is there anywhere you must visit? Tell me those three things, and I will put together an itinerary tonight that you can use the moment you land."
+    ],
+    "sample_title": "成都 · 10 分钟英文宣讲稿（五段式）",
+    "sample_source": "成都介绍_宣讲稿_五段式.docx",
+    "sample_sections": [
+      "0:00–1:00 开场钩子（60 秒）",
+      "1:00–3:00 为什么重要（120 秒）",
+      "3:00–7:00 具体怎么做（240 秒）",
+      "7:00–9:00 可信证据（120 秒）",
+      "9:00–10:00 收尾与下一步（60 秒）"
+    ]
+  },
+  {
+    "id": "pp_art",
+    "title": "介绍一件艺术品",
+    "brief": "Introduce one piece of art you know well to an audience with no art background — ten minutes.",
+    "brief_zh": "向没有艺术背景的听众介绍一件你熟悉的艺术品，10 分钟。",
+    "audience": "non-specialist clients",
+    "points": [
+      "what the object is: name, maker, date, medium",
+      "what the viewer is actually looking at, described plainly",
+      "the context it was made in and what the maker was responding to",
+      "the technique or material and why it mattered",
+      "how to read the composition: light, colour, subject, scale",
+      "why it still matters today",
+      "what a first-time viewer should look for"
+    ],
+    "sample_en": [
+      "Let me start with a number. Twelve metres. That is roughly four cars, or one very long corridor. Now imagine a painting that size, on silk, and imagine you cannot see all of it at once. You have to walk it. That is what we are looking at: A Thousand Li of Rivers and Mountains, painted in 1113 by a teenager named Wang Ximeng. He was about eighteen. I want to spend the next ten minutes on why a piece of silk, nine hundred years old, still stops people in a room. You do not need an art background tonight. You need ten minutes and a little curiosity.",
+      "So why does this one matter? Partly what it is, partly who made it. It is a handscroll, ink and mineral colour on silk, about fifty-one and a half centimetres high and nearly twelve metres long. A handscroll is not a poster. You open it an arm's length at a time, right to left, then close it. Designed to be read in time, not taken in at a glance. It belongs to the blue-green landscape tradition. The name sounds decorative. The idea is not. In Song painting a landscape is never just scenery; it is an argument about how the world should be. Look closely: an ordered realm. Mountains in their proper place, rivers running where they should. Villages, bridges, boats, and tiny people at work. Nobody is starving. Nobody is fighting. The emperor's rule looks as natural as the mountains. Then there is the painter. Wang Ximeng was a student in Emperor Huizong's painting academy, about eighteen when he finished it. He died in his twenties, so this is effectively his only major work. A teenager painted the definitive picture of a well-ordered world, then vanished from the record. Not a postcard. A political statement by somebody who had barely started his life.",
+      "Now how to look at it, because a twelve-metre scroll defeats the museum habit of standing in front of a picture. You move along it, the way it was unrolled, and it rewards slow walking. Notice the ink line underneath everything: every ridge and rock is drawn first in black, then the blue and green are laid over it in thin washes, so the mountains have a skeleton. Then notice how your eye is handled. A European painting of the period would pull you to one point. Here there is no single vanishing point. Instead the painter moves between three distances. High distance, where a peak towers over you. Deep distance, where ranges recede into haze. Level distance, where water and low land stretch away. It works like walking, not like looking through a window. Now the five sections. You begin low and open. Water, a few banks, mist, room to breathe. Nothing dramatic: he is letting your eyes adjust. Then the mountains rise, and villages and bridges appear, and you understand that people live here. There is a long low bridge with a pavilion on it, figures crossing, boats on the water, and you realise the river is a road. The middle passage is the busiest. A broad river, more boats, roofs among trees, paths that lead your eye over a ridge and into the next valley. Then comes the great peak, the highest point of the scroll, and it does not arrive suddenly. He builds it, ridge behind ridge, each paler, until the main mass stands up, and by then you have walked uphill for metres, so the climb feels earned. After the peak it opens out. Water, distance, a last village, a quiet path, and it lets you go. And the small details carry the argument. A fisherman in a boat. Two figures on a path. A roof half-hidden in trees. A few brushstrokes each, and they say the whole thing. The landscape is inhabited, the people are small, and that is right. The mountains are not a threat and the humans are not the masters. They are in proportion. You are being shown a world that works.",
+      "Which brings me to the strangest fact about this painting: the blue is still blue. After nine hundred years. Those colours are ground minerals, azurite for the blues and malachite for the greens, and mineral pigment does not fade the way dye does. It sits on the silk like powder, and it holds. A stone, ground fine, brushed onto fabric, and nine hundred years later it has not given up. That is why the blues look electric rather than ancient. But the same thing that preserves it makes it fragile. The layers are sensitive to light, and the silk cracks and yellows if you handle it too much. So it lives in the Palace Museum in Beijing, in the dark, and it has been shown only a handful of times in decades. When it comes out, people queue for hours to walk past it for a few minutes. That is the trade. A thing this vivid survives only by being hidden. Most of what we have from that period reaches us through later copies. This one is the original, still that blue, and that is not a small thing.",
+      "So what do we do with this? If a boy of eighteen could hold a whole world in his head, every ridge, every bridge, every boat, and then spend however long it took to paint it across twelve metres of silk, what exactly are we in such a hurry about? I work in technology, and we talk about speed all day. A twelve-metre scroll is a quiet lesson in long-horizon planning: you finish it only if you can see the end before you get there. Thank you. I would like to hear what you saw."
+    ],
+    "sample_sections": [
+      "0:00–1:00 开场钩子（60 秒）",
+      "1:00–3:00 为什么重要（120 秒）",
+      "3:00–7:00 具体怎么做（240 秒）",
+      "7:00–9:00 可信证据（120 秒）",
+      "9:00–10:00 收尾与下一步（60 秒）"
+    ],
+    "sample_title": "介绍一件艺术品：千里江山图 · 10 分钟英文宣讲稿",
+    "sample_source": "AI 撰写 · 待重点复核"
+  },
+  {
+    "id": "pp_company",
+    "title": "介绍你的公司",
+    "brief": "Introduce your company to a client who has never worked with you — ten minutes.",
+    "brief_zh": "向一个从未合作过的客户介绍你的公司，10 分钟。",
+    "audience": "a new client",
+    "points": [
+      "what the company does in one sentence a client would repeat",
+      "size, footprint and the markets it serves",
+      "the two or three capabilities that matter to this client",
+      "one proof point: a project, a market position, a certification",
+      "how you work with clients: process, team, support",
+      "where you are investing next",
+      "a clear next step you want from the meeting"
+    ],
+    "sample_en": [
+      "Good morning. Let me start with a small number. In 1987, in Shenzhen, a man in his early forties started a company with about twenty-one thousand yuan. That is roughly the price of a modest car back then. He was a former army engineer, and his first business was simple: he resold phone switches that other people made. His name is Ren Zhengfei. The company is Huawei. That is where we come from. Not a ministry, not a bank, not a big state group. A small private company that had to earn every customer it got. And I think that origin still explains how we behave today.",
+      "Three things about us are unusual, and they matter because they decide what kind of supplier we can be. First, we are employee-owned. We are not listed, and we are not a state-owned enterprise. Ownership rests with our employees through a union shareholding scheme. So we do not manage a share price quarter by quarter. We can plan in five-year blocks, and the people deciding are the people doing the work. Second, we put an unusually large share of revenue back into research. In recent years that has been around a quarter of annual revenue, over a hundred and sixty billion yuan, which has made us one of the largest patent holders in the world. You may not care about patents. You care that what you buy this year is still supported in 2032, and that spare parts still exist. Third, we are broad. Carrier networks, 5G and now 5.5G. Enterprise ICT. Huawei Cloud. Digital power. Devices. Intelligent automotive solutions. So you get one architecture instead of five vendors arguing. That breadth is how we carry your problem end to end. And one thing we avoid: we do not just sell boxes and disappear.",
+      "So let me tell you how we actually work, because that is the part you will live with. The first thing we do is listen. Before we propose anything, two or three of our engineers sit in your offices for two or three days, and they ask questions that are not about our products. What is your peak traffic, and when does it happen? How stable is your grid? Who is on call at night now? What does one stranded site cost you in a week? We write it down and show it back to you, because the written requirement has usually gone stale before it reaches procurement. Then we co-design. Not a slide deck, a design workshop, with your engineers and ours in the same room, arguing about the same diagram. We agree the architecture, the acceptance criteria, and what done actually means, in writing, before anybody signs. Then we pilot. We pick the hardest site, not the easiest, and we prove the design there. If it fails, you have lost a month, not a year, and you have not paid for a national rollout. Then we deliver, and we plan the cutover with you, at night, in windows you choose, with a rollback plan written down before we start. We bring in local partners for civil works and installation. We hire local engineers and put them through certification, because the person who fixes your network at three in the morning should live in the same country as your network. In North Africa we have run training programmes with local universities for years, and some engineers we certified now work for our customers rather than for us. Capability that stays in the country is the point. And then we stay. Maintenance contracts, local spare parts, quarterly reviews where we show you what failed and why. I will name the difficult subject too. Huawei has been under political pressure in some markets, and I am not going to argue politics with you. What I will say is that it is exactly why we lead with transparency: we open our products to independent security review, we can host your data locally, and we put the evidence in front of your own engineers rather than asking you to trust us. Ask for the audit.",
+      "On evidence, and I will keep this short, because claims are cheap. We are around two hundred and seven thousand people, in more than a hundred and seventy countries and regions. That scale is not the point. The point is that we have built and run networks in the hardest conditions there are: fifty-degree heat, unstable power, sites you reach by four-wheel drive, budgets that do not stretch. That experience is not theoretical for us. Here in North Africa we have delivered carrier, enterprise and cloud projects for many years, and some of those networks have run through two generations of technology. I can take you through references in detail, including the ones where something went wrong, because those are the honest ones. We publish our annual report and our security certifications, and we will send you the raw documents rather than a summary. If you want a number specific to your sector, I will bring it next week instead of guessing today. I can also give you the name of a customer in your own sector and let their technical director tell you what it is like to work with us, without me in the room.",
+      "So that is us, in ten minutes. A company that started with twenty-one thousand yuan and a reseller's licence, that is owned by the people who work in it, that spends about a quarter of its revenue on research, and that would rather be judged two years after the signature than on the day of the signing. Now I would like to stop talking, because the useful half of this meeting is yours. Of the things on your plate this year, the cost of running what you have, the speed you can launch something new, or the risk of being locked in, which one keeps you awake?"
+    ],
+    "sample_sections": [
+      "0:00–1:00 开场钩子（60 秒）",
+      "1:00–3:00 为什么重要（120 秒）",
+      "3:00–7:00 具体怎么做（240 秒）",
+      "7:00–9:00 可信证据（120 秒）",
+      "9:00–10:00 收尾与下一步（60 秒）"
+    ],
+    "sample_title": "介绍你的公司：华为 · 10 分钟英文宣讲稿",
+    "sample_source": "AI 撰写 · 待重点复核"
+  },
+  {
+    "id": "pp_solution",
+    "title": "介绍一个技术方案（客户版）",
+    "brief": "Pitch one technical solution to a non-technical client — ten minutes, no jargon that they cannot follow.",
+    "brief_zh": "向非技术客户讲一个技术方案，10 分钟，不能堆术语。",
+    "audience": "a non-technical client decision maker",
+    "points": [
+      "the problem the client has, described in their words",
+      "what is happening today without your solution, and what it costs them",
+      "the solution in one sentence, then how it works in plain language",
+      "two or three concrete design choices and why they matter to the client",
+      "evidence: benchmark, comparable deployment or pilot data",
+      "cost, timeline and what the client must provide",
+      "risks and how you reduce them",
+      "the exact next step"
+    ],
+    "sample_en": [
+      "Let me start with what I am not going to sell you. I am not going to stand here and count chips, or compare our machines with anyone else's on some benchmark. That is a hardware conversation, and it is the wrong one for a ministry. Sovereign AI is not a box you buy. It is an operating model you build. You are not purchasing compute power. You are purchasing a working system, the people who can run it, and control over your own data. That sounds like a bigger promise. It is. But it is the only version that survives contact with reality.",
+      "So why does this matter here, in North Africa, right now? Because the default path is quietly bad for you. The default path is renting intelligence from a foreign cloud, sending citizens' data abroad, and hoping the terms never change. That is not a technical detail. It is a sovereignty question wearing a technical costume. For a telecom it is the same question, because network data is the most sensitive asset in the country. I ask three plain questions. Where does the data physically live? Who can change how the system behaves? And who do you call at two in the morning when it breaks? A pile of servers answers none of those. The second problem is language. General models are trained mostly on English and Chinese. They are mediocre in Arabic, weaker in administrative French, and close to useless in Amazigh. If your assistant cannot read a real government form, it is a demo, not a service. The third problem is dependency. A closed system is a permanent relationship with one vendor, on their terms, with your staff unable to touch the inside. So what you need is not more compute. It is a system inside your borders, in your languages, run by your own people.",
+      "Think of it as one building, and let me walk you through it floor by floor. The foundation is our own AI chips, a domestically controllable compute base, built to train and serve models at national scale. The supply of intelligence to your country is not something a foreign government can pause, and the cost curve is ours to manage. On that foundation sits the supporting structure: general-purpose servers, enterprise storage, and a lossless network that keeps the building breathing. If the network drops packets between storage and the training cluster, expensive chips sit idle and your timeline slips. So we design for one thing: no bottleneck between training, data and inference. The third layer is the envelope. A sovereign cloud on your premises, under your law, so your data never leaves the country, with government-grade isolation and audit from day one. Nothing is copied back to us, and nothing can be switched off from outside your borders. Inside the envelope are four rooms. The first is the data room, where local-language material, Arabic, French and Amazigh, is collected, cleaned, labelled and governed. This is where sovereignty actually lives, because a model is only as local as its corpus. The second is the training centre, where we fine-tune or pre-train foundation models on that corpus. The third is the inference centre, and this is where I would spend your money. Our model-as-a-service platform lets a ministry, a bank or a telecom consume AI as a metered service, per call, per month, instead of each building its own data centre and hiring scarce engineers. One platform, many tenants, one bill, one security model. That is how a country gets AI into thirty agencies without thirty procurements. The fourth is the agent platform, where models become governed workflows: a tax assistant that checks a return, a document reviewer that flags a missing signature, with permissions, audit logs and a human in the loop. Two pictures of it working. A government service assistant answers citizens in Arabic and French, drawing only on official documents, with every answer logged. An inspection system for power grids or oil and gas reads equipment condition by camera and flags faults before they fail. And we open the toolbox, with CANN and MindSpore, so your engineers can build on it and you are not locked to one vendor.",
+      "Why should you believe this? Because we have built this shape of system in comparable national markets. The first service usually goes live inside one ministry, not across the whole state. It works, people use it, and demand spreads sideways, because the corpus and governance are already in place and the next service is a configuration, not a construction project. In the programmes that succeeded, three things were true. The data stayed inside the country's perimeter. The customer's engineers were trained alongside ours from week one, not after handover. And the scope was honest about time. So let me give you that honesty. A full national deployment is an eighteen to twenty-four month build. The first six months are corpus and cloud foundation, the next year is training and first services, the rest is scale and skills transfer. Anyone who says otherwise is selling a box of chips and calling it a strategy. The technology is the easy part. What decides whether it still works in two years is the operating model, the data governance, and whether your own people were trained to run it.",
+      "So let me leave you with the honest offer. At the end you have a working system inside your borders, a local team that can run and extend it, and data that never leaves the country. Sovereignty is not a purchase you make once. It is a capability you keep, and it has to be exercised. The measure of success is not launch day. It is the day your engineers release a new service without calling us. My question is simple. If I handed you that system tomorrow, who in your organisation would own it, and what would you want it to do first?"
+    ],
+    "sample_sections": [
+      "0:00–1:00 开场钩子（60 秒）",
+      "1:00–3:00 为什么重要（120 秒）",
+      "3:00–7:00 具体怎么做（240 秒）",
+      "7:00–9:00 可信证据（120 秒）",
+      "9:00–10:00 收尾与下一步（60 秒）"
+    ],
+    "sample_title": "介绍一个技术方案：主权AI端到端 · 10 分钟英文宣讲稿",
+    "sample_source": "AI 撰写 · 待重点复核"
+  },
+  {
+    "id": "pp_review",
+    "title": "介绍一次项目复盘",
+    "brief": "Walking a client through a project that finished: what happened, what went wrong, what you learned — ten minutes.",
+    "brief_zh": "向客户复盘一个已结束的项目：发生了什么、哪里出了问题、学到什么，10 分钟。",
+    "audience": "a client steering committee",
+    "points": [
+      "the objective and the success criteria you agreed at the start",
+      "what actually happened, in order, with dates",
+      "the one or two problems that mattered and their root cause",
+      "what you changed in response",
+      "the result against the original criteria, with numbers",
+      "what you would do differently",
+      "what this means for the next phase"
+    ],
+    "sample_en": [
+      "Good morning, and thank you for making the time. I want to tell you about a project we finished. Not the version in the slide deck. The real one. Twelve weeks, four hundred civil servants, one ministry, and a promise about sovereign AI we had to keep in public. I was the architect, so where it went wrong, that is mine to explain. In the next ten minutes I will tell you what we built, what broke, and what I would do differently. I will keep it honest, because a clean story would not help you. There is one number here that still makes me uncomfortable.",
+      "Here is the brief. A ministry wanted an AI assistant for citizen services, and a second tool to help staff review documents before publication. Both had to run on a sovereign cloud stack, with models that worked in the local languages. No data leaving the country. That was a condition, not a preference. Twelve weeks from kick-off to pilot go-live, and about four hundred civil servants using it by the end. We agreed three success criteria. The assistant had to answer citizens in Arabic and French, not in English with translation bolted on. The ministry had to keep control of its own data, inside its own borders. And local engineers had to run the system without us. Why it mattered is that this was never a demo. When a citizen asks a question in Arabic and the system answers, that answer has consequences. When the ministry keeps its own data inside its own walls, that is a political statement as much as a technical one. So we were not selling software. We were proving a national institution could own its own intelligence. If they still needed us in month six, we had failed, however good the model looked.",
+      "What actually happened was less tidy, and I will take it in order. Week one, we started data work. The audit said the records were mostly usable. They were not. Duplicate citizen records, three date formats, forms scanned with no text layer, categories that meant different things in different departments. We did not touch the models for six weeks. Six of our twelve weeks went into cleaning and labelling. What we did was stop pretending we could do it alone. Two local data teams, the ministry's records staff, a labelling guide the ministry signed, and scope cut to the forty request types that filled the queue. That decision saved the pilot. If we had tried to clean everything, we would still be cleaning. The second problem was language. In one queue we had Modern Standard Arabic, Egyptian dialect and French, sometimes in the same conversation. The model handled formal Arabic well. Colloquial Arabic it handled badly, and citizens do not speak like a press release. We knew the mix existed on paper. We had not measured how much of the queue it was. So we built a test set of six hundred real call-centre queries, recorded with permission, and ran it every Friday. That told us the truth the benchmark had hidden. We added dialect data, retrained, and added a fallback: low confidence went to a human. By week nine it was usable. I will not say solved. The third problem was the server room. Cooling and power were marginal, so we re-planned the rack layout mid-build. That cost about a week of engineering and a delayed hardware order. That one was our miss. We assumed a government facility had headroom, and we did not send an engineer to look. Then, in week seven, the sponsor changed, and we lost about three weeks re-aligning. I will not put that on the ministry. A sponsor change is normal. Our failure was that too little was written down in a form that survived him leaving. So we wrote a one-page charter, re-baselined with the new sponsor, and had him sign it. Weeks ten to twelve were training and handover. By week ten the local engineers were running it without us, which was the criterion I cared about most.",
+      "Three lessons, and I will keep them plain. First, sequence matters. Data before GPUs. Six of our twelve weeks went to data, and that is the number I mentioned at the start. Half the project on data, and I used to call it an overrun. It was the work. The model was the easy part; we could have trained it in days once the data was ready. Buy the hardware first, and you spend the first month admiring it while your engineers wait for clean data. Second, measure the baseline before you promise a percentage. We said about a third faster, and in the pilot group we got about a third faster, because we timed the old process for two weeks before go-live. If we had guessed, we would have guessed wrong. Third, put the acceptance test on dialect coverage, not accuracy on a clean benchmark. Our benchmark score was high while citizens were getting bad answers. A model can pass your test and still fail a citizen in Cairo. Name the dialects, name the queues, and say what happens when the system does not understand. That last one is the change I would make first.",
+      "So that is the honest version. Twelve weeks, four hundred users, a third faster, six weeks of data work we did not plan for, and three weeks lost to a change of sponsor. We still shipped on the date we promised, but only by cutting scope to forty request types. The ministry owns its data, and its engineers run the system without us. I am proud of that. Next time I would start the language work in week one. My question is this. When you plan your own pilot, what will you measure before you promise a number, and who will still be here at week twelve?"
+    ],
+    "sample_sections": [
+      "0:00–1:00 开场钩子（60 秒）",
+      "1:00–3:00 为什么重要（120 秒）",
+      "3:00–7:00 具体怎么做（240 秒）",
+      "7:00–9:00 可信证据（120 秒）",
+      "9:00–10:00 收尾与下一步（60 秒）"
+    ],
+    "sample_title": "介绍一次项目复盘：北非主权AI试点 · 10 分钟英文宣讲稿",
+    "sample_source": "AI 撰写 · 待重点复核"
+  },
+  {
+    "id": "pp_product",
+    "title": "介绍一个产品",
+    "brief": "Launch a product to an audience of potential buyers — ten minutes.",
+    "brief_zh": "向潜在买家发布一款产品，10 分钟。",
+    "audience": "potential buyers",
+    "points": [
+      "who it is for and the specific situation it solves",
+      "the three features that matter, each tied to a benefit",
+      "how it compares with what they use today",
+      "any proof: sales, field data, testimonials",
+      "price and total cost of ownership",
+      "availability and how to buy",
+      "a closing call to action"
+    ],
+    "sample_en": [
+      "Good morning, everyone. Let me start with something you have all felt but probably never measured. In most AI deployments, the expensive part is not the training run. It is the bill for generating answers, every day, for every user. And most of that money is spent waiting. Memory is slow, the model is big, and the card sits there with idle compute. I have ten minutes, so I will not read a data sheet at you. Huawei calls this part the Ascend 950DT. By the end of this session I want you to know why it exists, what it changes for your business, and whether it belongs in your next cluster.",
+      "Let me set out the problem, because the specs only make sense against it. A large model works in two phases. First it reads your whole prompt. That phase is heavy matrix maths and scales well across many chips. Then it writes the answer one token at a time. That second phase, decoding, behaves differently. Every new token needs the model weights, and those weights come out of memory again and again, for every token, for every user. So decoding is not limited by compute. It is limited by how fast memory can feed it. In short, the chip waits, and your customers wait with it. That is why teams buy cards with impressive peak numbers, load a 70 billion parameter model, and still see slow answers. The peak number was never the constraint. The second problem is size. A large model often does not fit one device, so engineers split it across two, and lose weeks to partitioning, communication overhead and latency spikes. The third problem is supply. If the cards cannot be delivered, or the software stack is a patchwork, your cluster stays on paper. Memory bandwidth, awkward splitting and reliable supply: that is what this part answers.",
+      "Now the specs, and what each one does for you. First, memory. This part carries 144 gigabytes of Huawei's own HBM, our HiZQ 2.0 design. Why does that matter? A 70 billion parameter model in eight bit precision needs about 70 gigabytes for its weights alone. On a smaller card those weights eat everything, and nothing is left for the key value cache, the working memory that keeps every conversation alive. Here the weights take 70 gigabytes, and you still have over 70 gigabytes for that cache. At long context one session can need a couple of gigabytes, so the difference is a handful of users on one card, or dozens. Second, bandwidth, about 4 terabytes per second. Every token reads the weights again. Divide 4 terabytes a second by 70 gigabytes and you get roughly 57 tokens a second across the whole batch. That is your cost per token floor, and a part with half the bandwidth has twice the floor. Third, the low precision formats, FP8, MXFP8 and MXFP4, at about 1 petaflop in FP8 and 2 petaflops in MXFP4 class. Fewer bytes per weight means more users per card and less power per answer, which lands on total cost of ownership. Same rack, same power, more users served. Fourth, dual die. Two dies, one unified memory space, about 2 terabytes per second between them. The two dies behave as one device, so you do not slice your model in half, rewrite your partitioning, and debug latency spikes at two in the morning. Your framework sees one memory space, one model, one device. That is engineering weeks back, and integration risk you never carry. Fifth, the vector unit, and most buyers underestimate this. Attention, softmax, normalization, sampling: none of it is big matrix maths, but all of it sits in the critical path of every token. A weak vector unit makes an expensive matrix engine wait. A strong one keeps it fed, and latency stays flat as context grows. In production that is a steady service instead of a queue at peak hours.",
+      "This is not a slide deck promise. The 950 family was announced at Huawei Connect in September 2025, in two variants. The 950PR arrives early 2026, tuned for prefill and recommendation. The 950DT I am presenting lands in the fourth quarter of 2026, aimed at decode heavy inference and training. Ascend 960 follows in 2027, and 970 in 2028. We are building our own HBM line too, starting with HiBL 1.0 for the 950PR, at 128 gigabytes and about 1.6 terabytes per second. For scale out we pair these chips into SuperPoD class systems rather than pretending one card is enough. And let me be honest, because you will find this out anyway. On raw bandwidth the top NVIDIA parts are still a little ahead, around 4.8 terabytes per second for the H200 class. So on a spec sheet, I am not your argument. I am your argument if you need availability, a full domestic stack you control, and fit for the workloads you actually run. That is who this is for: telecom operators, banks with rules about where data lives, government clouds, and model builders here who cannot wait two quarters for an allocation.",
+      "Let me close with the question that matters more than any figure I gave you. When you plan your next inference cluster, what are you really buying? Are you buying the highest bandwidth number on a chart? Or answers per second, per dollar, delivered on a date you can plan around, from a partner who can supply you in three years? If it is the second, the 950DT deserves a look, and I would like to talk about your workload. So here is my question. What is the one model you most need to serve faster next year, and what is stopping you today? Thank you."
+    ],
+    "sample_sections": [
+      "0:00–1:00 开场钩子（60 秒）",
+      "1:00–3:00 为什么重要（120 秒）",
+      "3:00–7:00 具体怎么做（240 秒）",
+      "7:00–9:00 可信证据（120 秒）",
+      "9:00–10:00 收尾与下一步（60 秒）"
+    ],
+    "sample_title": "介绍一个产品：华为昇腾950DT · 10 分钟英文宣讲稿",
+    "sample_source": "AI 撰写 · 待重点复核"
+  },
+  {
+    "id": "pp_role",
+    "title": "介绍你的岗位与工作",
+    "brief": "Explain your role and how you actually spend your week — ten minutes, for colleagues who do not know your team.",
+    "brief_zh": "向不熟悉你团队的同事讲清你的岗位和一周真实在做什么，10 分钟。",
+    "audience": "colleagues from other teams",
+    "points": [
+      "your title and what the team is responsible for",
+      "the three main things you own",
+      "a typical week, hour by hour where it matters",
+      "the hardest part of the job and how you handle it",
+      "one project you are proud of and your role in it",
+      "who you depend on and who depends on you",
+      "how people should approach you when they need something"
+    ],
+    "sample_en": [
+      "Let me start with a question you've never had to answer. If a government handed you a billion dollars for artificial intelligence tomorrow morning, what would you buy first? Most people say GPUs. Almost nobody says clean data, or skills, or a legal framework for where that data is allowed to live. I sit in the middle of that gap for a living. I'm an AI solutions architect at Huawei's North Africa regional office, and my job is basically to answer that question country by country, before the money gets spent in the wrong order. Ten minutes will show you what that looks like.",
+      "Our region covers Egypt, Morocco, Algeria, Tunisia, Libya and the markets around them: six countries, six regulators, six different budgets. I have four jobs, and they overlap every day. The first is market insight. I track what governments and telecom operators actually buy, which national AI strategies are real and which are press releases, where the money sits, and what competitors promise. The second is sovereign AI strategy. Every country here asks the same question: how much AI should we own, and how much should we rent? I shape the regional playbook: what to own in data, models and skills, what to rent, and in what order. Nobody hands you a strategy. You assemble it from a hundred conversations. The third is solution design. A strategy on a slide is worthless, so I turn it into reference architectures, bills of material, and proof-of-concepts on the customer's own data, inside their own country. The fourth is expansion: win a lighthouse project, prove it, then repeat it in the next country instead of starting from zero. So I'm the bridge between a ministry's ambition and a rack of equipment that does something useful.",
+      "Let me tell you what a real week looks like, because it isn't what people imagine. Monday, a workshop in Cairo with a telecom operator's data team: four hours while they explain how their billing, network and customer data actually live together, and don't. Nobody wants a slide. They want to know whether it works on their mess, not our demo. Tuesday, an architecture review with our own engineers, where I say no to a design that is beautiful and unbuildable, because a reference architecture that only works in a lab is a liability. Wednesday, a PoC review. Did the model hit the accuracy we promised on their data, or on our clean sample, falling apart the moment a real document arrived? That is the most valuable hour of the week. Thursday, partner enablement, because we don't deliver alone, and a local partner who can't explain the solution is a risk to the whole project. Friday, writing: proposals, response documents, and a call with the product lines, who need to know what the region wants before they build the next version. Some weeks I spend sixty percent of my time just listening to customers. Not designing, listening. In this job listening is design work, because a customer will tell you where the real constraint is if you stop talking long enough. I do it across Arabic, French and English, often on the same day, with a ministry in one meeting and a regulator in the next, where the residency rule I quoted before lunch is not the rule that applies after it. Now the same work as a sequence. Egypt first: a national operator wants a sovereign AI platform, so we run a workshop, then a reference architecture, then a proof-of-concept on their call-centre data in Arabic. It works, and we publish it as a lighthouse. Eight months later I am in Morocco, not starting from zero: I carry the Egyptian architecture, the bill of materials and the hard lessons about data quality, and I change maybe thirty percent, because the regulator wants a different residency model and the documents are in a different French. Then Algeria, where approval is slower than the technology, so we spend the first month mapping who actually signs, not what we will build. That is the real work: one proven thing, repeated with local changes, in the right order.",
+      "What does good look like? Not a slide with a big number. It is when a customer's own data, in their own data centre, produces an answer their engineers trust, and the next conversation is phase two instead of whether it works. It is when a country about to buy compute first fixes its data governance, because we showed them the sequencing. It is the Egyptian reference architecture reused, with local changes, in Morocco eight months later, delivered by a partner in Casablanca without me on the call. I keep a simple scoreboard: architectures that became deployments, PoCs that converted, countries that moved from a slide to a signed contract. That is slower than it sounds, and it is the only metric I trust. And the honest part: the hardest thing in this job has never been the technology. It is the sequencing. A country that buys GPUs before it has clean data doesn't get AI. It gets a very expensive space heater. So my job is not to sell the biggest box. It is to say, in this order, and be trusted on it.",
+      "So that is my week, and that is the job in one line: less building models, more building the order in which things should happen. Which is why I want to end with a question. In your own market, what is the real bottleneck: the compute, the data, the skills, or the willingness to change how decisions get made? Because my answer changes every time I cross a border. In Egypt it is data readiness. In Morocco it is often the budget cycle. In Algeria it is the pace of approval. I would genuinely like to hear yours, and I will happily trade stories afterwards. Thank you."
+    ],
+    "sample_sections": [
+      "0:00–1:00 开场钩子（60 秒）",
+      "1:00–3:00 为什么重要（120 秒）",
+      "3:00–7:00 具体怎么做（240 秒）",
+      "7:00–9:00 可信证据（120 秒）",
+      "9:00–10:00 收尾与下一步（60 秒）"
+    ],
+    "sample_title": "介绍你的岗位与工作：华为北非地区部 AI 架构师 · 10 分钟英文宣讲稿",
+    "sample_source": "AI 撰写 · 待重点复核"
+  },
+  {
+    "id": "pp_travel",
+    "title": "介绍一次旅行",
+    "brief": "Tell the story of one trip that changed how you see something — ten minutes.",
+    "brief_zh": "讲一次改变了你某个看法的旅行，10 分钟。",
+    "audience": "clients over dinner",
+    "points": [
+      "where and when, and why you went",
+      "one scene told in detail, not summarised",
+      "something that surprised you",
+      "the difficulty or mistake, and how you got through it",
+      "what the local people or customs taught you",
+      "what you saw differently afterwards",
+      "why you still talk about it"
+    ],
+    "sample_en": [
+      "Let me start with a number. Six hundred and thirty-two years. That is how long it took to finish one building in Germany. The first stone went in in 1248. The last went in in 1880. Generations were born beside that site, worked on it, and died without seeing a roof. Last February I flew from Cairo to Germany for ten days and stood in front of that building. I am a solutions architect. I sell projects with eighteen-month timelines, and I defend them in meetings. Standing there, I felt ridiculous. In the next ten minutes I will tell you about that trip, and the one thing it changed in how I work.",
+      "Before I went, I believed the measure of a serious project was speed. In Egypt we build fast. A new city rises in a few years. A network goes live in months. My clients ask for a three-year roadmap, and I am paid to make it look certain. So I measured everything by delivery dates. The trip did not turn me into a romantic. I do not believe in six-hundred-year plans, and a telecom operator in Cairo should not wait a century for anything. What changed was smaller. I stopped asking when this will be finished, and started asking whether it will still stand when it is, and whether someone else can carry it forward if I am not here. That is now the first question in my design reviews, before cost and timeline. It changes what I write in a document. It changes where the money goes. A cathedral that took six hundred years is not an argument for working slowly. It is an argument that what you leave behind must be strong enough for the next person to continue, not so complete that nobody can touch it. That is what I took home.",
+      "Now the trip. I flew Cairo to Frankfurt, four and a half hours, then took the ICE to Cologne, about one hour. Cologne Bonn airport is even closer, fifteen minutes from the station. I chose Frankfurt because I wanted the train. In Cologne you come up the station steps and the cathedral is simply there: black with age, one hundred and fifty-seven metres, taller than everything around it. It is UNESCO World Heritage, and it survived the war while the city around it did not. I climbed the south tower. Five hundred and thirty-three steps, a spiral staircase with two-way traffic, cold wind at the top. Below me the Rhine and the Hohenzollern Bridge, covered in love locks, so heavy that engineers check the weight. In the old town I ordered Kölsch. It comes in a glass of zero point two litres, and the waiter keeps replacing it until you put your coaster on the glass. That is how you say stop. The Altstadt is small and walkable. I wanted the Roman-Germanic Museum, and I walked there on Monday. Closed. Every museum in the city was closed. I had read that, and I had forgotten it. Practical lesson: contactless cards work everywhere, museums close on Mondays, and in February the light is gone by four. Next morning, ICE to Berlin, four and a half hours, booked early on a cheap Sparpreis fare with a BahnCard. It left on time and arrived twenty-five minutes late. German punctuality is real, and it is also a story Germans tell about themselves. Berlin is the opposite of Cologne. Cologne is one enormous building. Berlin argues with itself in public. I walked through the Brandenburg Gate, went up the Reichstag dome, free but registered weeks ahead, and crossed Museum Island, where the Neues Museum holds the bust of Nefertiti, an Egyptian queen in a German gallery. The island is UNESCO, and half of it is scaffolding, because they are still repairing what the war and the river did. I walked the East Side Gallery, one point three kilometres of the Wall turned into paintings, and the Memorial to the Murdered Jews of Europe, where the blocks grow taller as you walk in. Turkish food in Kreuzberg. Two-euro coffee, paid by card.",
+      "The moment I want to give you was not the top of the tower. It was a photograph on the staircase wall, halfway up. It showed the cathedral in the eighteen-sixties: the nave standing, the south tower still a stump, and a medieval crane sitting on top of it. That crane had been there for centuries. The city lived with an unfinished cathedral for so long that the crane became part of the skyline. People were born and died and the crane did not move. Then it was finished, and sixty years later the bombs came, and the city around it burned but the cathedral stood. In Berlin the Wall became a gallery. These people do not hide the unfinished part. They publish it. So when I came back to Cairo I opened a client architecture document and added a section that had never been there. I called it: what the next team inherits. It lists what is finished, what is deliberately left open, and why. Two pages is not a cathedral. But it is the first document I have written in ten years addressed to someone who comes after me.",
+      "That is the trip. Cairo, Frankfurt, Cologne, Berlin, and back. Ten days, one idea. I am not asking you to build slowly. I am asking what you are building that is designed to be continued. So here is my question. Think about the most important thing on your desk. When you imagine it finished, who is in the room? You, at the launch, with the slide? Or someone you have never met, ten years from now, using it every day and not knowing your name? If the honest answer is the first one, then maybe the crane is the part worth designing."
+    ],
+    "sample_sections": [
+      "0:00–1:00 开场钩子（60 秒）",
+      "1:00–3:00 为什么重要（120 秒）",
+      "3:00–7:00 具体怎么做（240 秒）",
+      "7:00–9:00 可信证据（120 秒）",
+      "9:00–10:00 收尾与下一步（60 秒）"
+    ],
+    "sample_title": "介绍一次旅行：从埃及去德国（科隆、柏林） · 10 分钟英文宣讲稿",
+    "sample_source": "AI 撰写 · 待重点复核"
+  },
+  {
+    "id": "pp_person",
+    "title": "介绍一个你敬佩的人",
+    "brief": "Introduce someone you respect to an audience that has never met them — ten minutes.",
+    "brief_zh": "向从未见过某人的听众介绍一个你敬佩的人，10 分钟。",
+    "audience": "clients and colleagues",
+    "points": [
+      "who the person is and how you know them",
+      "one specific event that shows their character",
+      "what they did that others would not have done",
+      "the quality you most admire, named precisely",
+      "how they influenced your own way of working",
+      "what they got wrong, to keep the portrait honest",
+      "what you would say to them today"
+    ],
+    "sample_en": [
+      "Good morning. I want to introduce you to a man most of you will never meet. He gives almost no interviews and does not attend award ceremonies. He built one of the largest technology companies in the world. His name is Ren Zhengfei. I have never met him either. I work for the company he founded, in North Africa, and I have spent years reading his letters to employees. That is the strange thing about him: he is everywhere in my daily work and nowhere in the news. So let me show you the man behind the company, through his decisions, not his titles.",
+      "Why does he matter to me? I am an AI solutions architect. I spend my days in customer meetings in Cairo, Tunis, Casablanca, listening to problems that are messy and full of trade-offs. People want certainty, a clear yes or a clear no. Most of the time, the honest answer is: it depends. Ren gave me a word for that. He calls it grey. The world is not black and white, and a leader who pretends otherwise will break something. When a ministry asks for a system that cannot be built in the time they want, I don't say yes and I don't say no. We sit down and find the middle path. Grey is not weakness. It is patience with reality, and a discipline: you keep your position open until the evidence is in. He also taught me to talk about survival instead of victory. A project that survives its first year, with real users, is worth more than a beautiful launch that dies in month three. A team that promises everything, delivers half, and loses the customer has forgotten that lesson. His thinking is usable. I can apply it on a Monday morning with a difficult customer.",
+      "Let me give you three decisions, because a person is what he chooses. The first is from 1987. He was forty-three. He had been an engineer, then a technician in the military, and he left in the 1980s with no company and no product. He went to Shenzhen and started Huawei with about twenty-one thousand yuan. The business was simple: he bought telephone switches and resold them. He could have stayed a reseller; the margins were fine. But the money and the knowledge sat with the foreign suppliers, so he decided to build his own switches. A reseller with a small bank account chose to become a manufacturer, and everything the company is today starts from that step. That is the first decision. The second decision is about where the money goes. From the early years, he put it back into research. Today that is roughly a quarter of revenue, every year. A quarter of everything you earn, spent on work that may fail. Most companies cannot do it, because the owners want the profit now. He did it anyway. So Huawei is not the cheapest company in the market; it is the company that owns more of its own technology. And for years it looked less profitable than it could have been. The third decision is about who owns the company. He could have taken it public, as many founders do, and become rich on the first day. Instead, Huawei is owned through a union shareholding scheme. It is not listed. He holds a small single-digit stake. The founder of one of the largest technology companies in the world owns a piece measured in single digits, while the rest belongs to the people who work there. So they share the result, and the company is not forced to think in three-month cycles. It can think in ten-year cycles. That is a design choice about time. Three decisions, then: in 1987 he stopped reselling and started building; afterwards he spent the profit on research; and he gave the ownership away, mostly, to the people who work there. None of that made him popular in the short term. All of it made the company last nearly forty years. That is what I mean when I say I respect him. Not the size. The shape of the choices.",
+      "So let me give you the evidence, because admiration without evidence is just feeling. Start with a number: twenty-one thousand yuan, in 1987. That was the capital. Today the company he started with that money is one of the largest technology companies in the world. I will not pretend the growth was smooth; there were hard years. But look at what did not change. He was born in 1944 in Guizhou province. His parents were teachers. He studied civil engineering, and he says they taught him to value education and to live simply. He gives almost no interviews and is not on the cover of magazines. And the money still goes to research, roughly a quarter of revenue in recent years. Compare that with the software industry I work in, where companies spend fifteen percent and call it bold. He spends a quarter and calls it survival. He does not describe his goal as winning. He describes it as staying alive, one more year, then one more. That is ambition with a memory of how easily things break. A founder who says that after forty years is telling you something honest about how he sees the world.",
+      "So I will close with a question, and I would like you to keep it. If you had built something with twenty-one thousand yuan, and it grew beyond anything you imagined, what would you keep and what would you give away? He kept the research and gave away the ownership. I don't know if I would have the nerve. That is the honest reason I respect him. Not because he won. Because he kept choosing the slower thing. And here is my question for you: in your own work, what are you building that is worth forty years? It is not a small question. Thank you."
+    ],
+    "sample_sections": [
+      "0:00–1:00 开场钩子（60 秒）",
+      "1:00–3:00 为什么重要（120 秒）",
+      "3:00–7:00 具体怎么做（240 秒）",
+      "7:00–9:00 可信证据（120 秒）",
+      "9:00–10:00 收尾与下一步（60 秒）"
+    ],
+    "sample_title": "介绍一个你敬佩的人：任正非 · 10 分钟英文宣讲稿",
+    "sample_source": "AI 撰写 · 待重点复核"
+  }
+]
